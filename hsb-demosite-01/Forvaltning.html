@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fastighetsförvaltning i Stockholm</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&amp;family=Ubuntu:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
+a{color:#1876d2}a:hover{color:#0f5aa6}
+.util a{color:#013366;text-decoration:none}.util a:hover{text-decoration:underline}
+.pill{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:20px;font-family:inherit;font-size:14px;font-weight:500;text-decoration:none;cursor:pointer;box-sizing:border-box;border:2px solid #013366}
+.pill.dark{background:#013366;color:#ffffff}.pill.dark:hover{background:#0b4a8a;color:#ffffff}
+.pill.light{background:#ffffff;color:#013366}.pill.light:hover{background:#eef4fb;color:#013366}
+.nl{font-family:'Oswald',sans-serif;font-weight:500;font-size:17px;letter-spacing:0.03em;text-transform:uppercase;color:#555555;text-decoration:none;background:none;border:0;padding:8px 0;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.nl:hover{color:#013366}
+.ddm a{display:block;padding:18px 28px;border-top:2px solid #ffffff;font-family:'Oswald',sans-serif;font-weight:500;font-size:19px;letter-spacing:0.03em;text-transform:uppercase;color:#555555;text-decoration:none}
+.ddm a:hover{background:#eeeeee;color:#013366}
+.mm a{display:block;padding:14px 0;border-bottom:1px solid #e3e3e3;font-family:'Oswald',sans-serif;font-weight:500;font-size:18px;text-transform:uppercase;color:#444444;text-decoration:none}
+.side a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid #e5e5e5;font-size:14px;color:#222222;text-decoration:none}
+.side a:hover{background:#f5f7fa;color:#013366}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 32px;border-radius:20px;background:#1876d2;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500}
+.btn:hover{background:#0f5aa6;color:#ffffff}
+.txt a{text-decoration:none}
+button.faq:hover{background:#f0f0f0}
+footer a{color:#ffffff;text-decoration:none}footer a:hover{text-decoration:underline;color:#ffffff}
+a:focus-visible,button:focus-visible{outline:2px solid #013366;outline-offset:2px}
+@media (max-width: 1000px){.desk{display:none !important}.util{display:none !important}}
+@media (max-width: 640px){.pill .lbl{display:none}.pill{padding:0 11px}}
+.pt-btn{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:6px;border:1px solid #013366;box-sizing:border-box;background:#ffffff;color:#013366;text-decoration:none;font-family:'Ubuntu',sans-serif;font-size:14px;font-weight:400;white-space:nowrap}
+.pt-btn:hover{background:#ebf4ff;color:#013366}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+
+<div style="background: #ffffff; font-family: 'Ubuntu', sans-serif; color: #333333; min-height: 100vh">
+<div role="region" aria-label="Ny webbplats" style="background: #ffffff; border-bottom: 1px solid #dfe3e8; padding: 8px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 24px; font-family: 'Ubuntu', sans-serif">
+<p style="margin: 0; font-size: 16px; color: #1f2933; text-align: center">Prova nya HSB.se - hjälp oss göra den bättre</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px"><a class="pt-btn" href="BrfForvaltning.html">Till demo</a></div>
+</div>
+
+
+<header style="background: #f7f7f7; position: relative; z-index: 10">
+<div class="wrap" style="display: flex; align-items: center; gap: 24px; padding-top: 12px; padding-bottom: 8px; flex-wrap: wrap">
+<a href="Main.html" aria-label="HSB Stockholm – startsida" style="flex: 0 0 auto"><img src="assets/b06051dcc4ad91de0be1c4f34c4494b2.png" alt="HSB – där möjligheterna bor" style="display: block; width: 112px; height: 78px; object-fit: contain; mix-blend-mode: multiply"></a>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; min-width: 0">
+<div class="util" style="font-size: 12px; color: #013366; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end"><a href="#">Begär offert</a><span aria-hidden="true">|</span><a href="#">Press</a><span aria-hidden="true">|</span><a href="#">Jobba hos oss</a><span aria-hidden="true">|</span><a href="#">Om HSB</a><span aria-hidden="true">|</span><a href="#">Aktuellt</a><span aria-hidden="true">|</span><a href="#">In English</a></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end">
+<a class="pill dark" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><span class="lbl">Sök</span></a>
+<a class="pill dark" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg><span class="lbl">Logga in</span></a>
+<a class="pill light" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg><span class="lbl">HSB Stockholm</span></a>
+</div>
+<nav aria-label="Huvudmeny" style="display: flex; align-items: center; gap: 36px; flex-wrap: wrap; justify-content: flex-end">
+<div class="desk" style="position: relative">
+<button class="nl" type="button" aria-expanded="{{dd}}" onClick="{{toggleDd}}">Sök bostad <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="{{ddChevron}}"><path d="m6 9 6 6 6-6"></path></svg></button>
+<template data-sc-if value="{{dd}}" hint-placeholder-val="{{false}}">
+<div class="ddm" style="position: absolute; left: -28px; top: 100%; width: 270px; background: #f7f7f7; box-shadow: 0 8px 20px rgba(0,0,0,0.12)">
+<a href="KopBostad.html">Köpa bostad</a><a href="HyrBostad.html">Hyra bostad</a><a href="HyrBostad.html">Hyra annat</a>
+</div>
+</template>
+</div>
+<a class="nl desk" href="Forvaltning.html" aria-current="page" style="color: #013366">Fastighetsförvaltning</a>
+<a class="nl desk" href="OldBospar.html">Bospar</a>
+<a class="nl desk" href="BoIHSB.html">Bo i HSB</a>
+<a class="nl desk" href="OldMedlem.html">Medlem</a>
+<a class="nl desk" href="Kontakt.html">Kontakt &amp; felanmälan</a>
+<button class="nl" type="button" aria-label="Meny" aria-expanded="{{menu}}" onClick="{{toggleMenu}}"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+</nav>
+</div>
+</div>
+<template data-sc-if value="{{menu}}" hint-placeholder-val="{{false}}">
+<nav class="mm" aria-label="Meny" style="background: #ffffff; border-top: 1px solid #e3e3e3; box-shadow: 0 8px 20px rgba(0,0,0,0.12)">
+<div class="wrap" style="padding-top: 8px; padding-bottom: 16px">
+<a href="KopBostad.html">Köpa bostad</a><a href="HyrBostad.html">Hyra bostad</a><a href="Forvaltning.html">Fastighetsförvaltning</a><a href="OldBospar.html">Bospar</a><a href="BoIHSB.html">Bo i HSB</a><a href="OldMedlem.html">Medlem</a><a href="Kontakt.html">Kontakt &amp; felanmälan</a>
+</div>
+</nav>
+</template>
+</header>
+
+<nav aria-label="Brödsmulor" style="border-bottom: 1px solid #e3e3e3">
+<div class="wrap" style="display: flex; gap: 10px; padding-top: 12px; padding-bottom: 12px; font-size: 14px; color: #777777; flex-wrap: wrap">
+<a href="Main.html" style="color: #888888; text-decoration: none">Hem</a><span aria-hidden="true">›</span><span aria-current="page" style="color: #333333">Fastighetsförvaltning</span>
+</div>
+</nav>
+
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px; padding-top: 40px; padding-bottom: 88px">
+<aside style="flex: 1 1 220px; max-width: 280px; min-width: 200px; align-self: flex-start">
+<nav class="side" aria-label="Fastighetsförvaltning – undermeny" style="background: #ffffff; box-shadow: 2px 2px 8px rgba(0,0,0,0.12)">
+<a href="Forvaltning.html" aria-current="page" style="font-weight: 700">Fastighetsförvaltning</a>
+<template data-sc-for list="{{side}}" as="m" hint-placeholder-count="12">
+<a href="#">{{m.label}} <template data-sc-if value="{{m.more}}" hint-placeholder-val="{{false}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></template></a>
+</template>
+</nav>
+</aside>
+
+<main class="txt" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-size: 40px; line-height: 1.15; font-weight: 500; color: #013366">Fastighetsförvaltning i Stockholm</h1>
+<p style="margin: 0; max-width: 720px; font-size: 16px; line-height: 1.65">Med fastighetsförvaltning från HSB Stockholm kan du vara säker på att lamporna lyser i trapphusen, att gräset klipps, att avgiftsavierna dyker upp i tid och allt annat som får vardagen att flyta på. Självklart gör vi även proaktiva åtgärder, för ett mer bekymmersfritt och framtidssäkrat boende.</p>
+<div><a class="btn" href="Kontakt.html">Kontakta oss</a></div>
+
+<a href="#" aria-label="Spela videon Fastighetsförvaltning – en tjänst från HSB" style="position: relative; display: block; max-width: 660px; aspect-ratio: 16 / 9; margin-top: 24px; overflow: hidden; background: #013366">
+<img src="assets/cc063dab0442e5be1d64b389a67ab249.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.45">
+<span style="position: absolute; left: 18px; top: 16px; right: 18px; color: #ffffff; font-size: 16px; font-weight: 500">Fastighetsförvaltning - en tjänst från HSB</span>
+<span style="position: absolute; left: 0; right: 0; top: 36%; text-align: center; color: #ffffff; font-family: 'Oswald', sans-serif; font-size: clamp(26px, 6vw, 52px); letter-spacing: 0.02em">FASTIGHETSFÖRVALTNING</span>
+<span aria-hidden="true" style="position: absolute; left: 50%; top: 58%; transform: translate(-50%, -50%); width: 68px; height: 48px; border-radius: 12px; background: #ff0000; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"></path></svg></span>
+</a>
+
+<h2 style="margin: 28px 0 0; font-size: 24px; font-weight: 500; color: #013366">Vad är fastighetsförvaltning?</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65">Att förvalta en fastighet handlar helt enkelt om att se till att fastigheterna är i gott skick och att eventuella problem åtgärdas snabbt. Det kan inkludera allt från att hantera reparationer och underhållsarbete till att förhandla med leverantörer och entreprenörer.</p>
+
+<h2 style="margin: 48px 0 6px; font-size: 30px; font-weight: 500; color: #013366">Vad vill din bostadsrättsförening ha hjälp med?</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px">
+<template data-sc-for list="{{help}}" as="c" hint-placeholder-count="4">
+<article style="background: #faf8f3; border: 1px solid #efebe2; display: flex; flex-direction: column">
+<img src="{{c.img}}" alt="" style="display: block; width: 100%; height: 150px; object-fit: cover">
+<div style="padding: 18px 16px 20px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1">
+<h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #333333">{{c.title}}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55">{{c.text}}</p>
+<div style="margin-top: auto; padding-top: 22px; text-align: center"><a class="btn" href="#">Läs mer</a></div>
+</div>
+</article>
+</template>
+</div>
+
+<h2 style="margin: 56px 0 0; font-size: 24px; font-weight: 500; color: #013366">Allt på samma ställe – nära er brf</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65">Med HSB får ni all kompetens en bostadsrättsförening i Stockholm behöver inom fastighetsförvaltning, föreningsstöd och utveckling av fastigheter. Vår samlade kraft med allt från <a href="#">fastighetsförvaltare</a> till <a href="#">ekonomer</a> och <a href="#">fastighetsskötare</a> jobbar för er. Det spelar ingen roll om ni är en brf eller annan typ av fastighetsägare, inte heller hur stor er fastighet är. Med lokalkontor över hela Stockholm och kundteam som jobbar för er så finns vi alltid nära er.</p>
+<h2 style="margin: 16px 0 0; font-size: 24px; font-weight: 500; color: #013366">Professionell fastighetsförvaltning kan öka fastighetens marknadsvärde</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65">Professionell fastighetsförvaltning kan bidra till att öka fastighetens värde genom att optimera driften. Att hitta effektiva energibesparingsåtgärder leder till att kostnaderna sjunker, vilket i sin tur påverkar marknadsvärdet positivt. Det är den typen av proaktiv fastighetsförvaltning HSB erbjuder, där vi arbetar med ett helhetsperspektiv för att skapa de bästa förutsättningarna för att förbättra fastighetens marknadsvärde.</p>
+<h2 style="margin: 16px 0 0; font-size: 24px; font-weight: 500; color: #013366">Från vardagsförvaltning till utveckling av er fastighet</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65"><a href="#">Fastighetsservice</a> eller <a href="#">energideklaration</a>? Gräsklippning eller utveckling av utemiljön? Betongarbeten eller <a href="#">relining</a>? Löpande redovisning eller långsiktiga ekonomiska analyser som hjälper er att spara pengar som ni kan investera i er fastighet? Enklare rådgivning eller engagerade <a href="#">fastighetsförvaltare</a> som avlastar styrelsen? Vi skräddarsyr förvaltningen efter era behov och erbjuder flexibla avtal som kan omförhandlas under kontraktstiden. Vilket behov ni än har så kan HSB Stockholm hjälpa er med er fastighetsförvaltning.</p>
+<h2 style="margin: 16px 0 0; font-size: 24px; font-weight: 500; color: #013366">Totalförvaltning - ett smidigt alternativ</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65">Totalförvaltning är en modell där allting som ingår i fastighetsförvaltning sköts av en och samma leverantör. Så om ni sluter avtal om totalförvaltning hos HSB tar vi ansvar för fastighetens drift, <a href="#">fastighetsskötsel</a> och både <a href="#">teknisk förvaltning</a> och <a href="#">ekonomisk förvaltning</a>. Det är en smidig lösning oavsett om ni är bostadsrättsförening eller annan typ av fastighetsägare, där allt går genom en och samma aktör som får bra överblick över alla delar av fastighetsförvaltningen.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 16px">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 24px; font-weight: 500; color: #013366">Enkel hantering av era ärenden i Mitt HSB</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65">I inloggat läge i <a href="#">Mitt HSB</a> kan ni enkelt följa era ärenden som rör både fastigheten och medlemskapet. Allt för att skapa en mer effektiv styrelse, nöjdare medlemmar och en fastighet som aldrig slutar att växa i värde.</p>
+</div>
+<img src="assets/5a96ad4b5631046ee96c445a6b83f803.jpg" alt="Mobiltelefon som visar Mitt HSB" style="flex: 0 0 auto; width: 150px; height: 150px; border-radius: 50%; object-fit: cover">
+</div>
+
+<h2 style="margin: 56px 0 6px; font-size: 30px; font-weight: 500; color: #013366">Ett enkelt byte</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px">
+<template data-sc-for list="{{steps}}" as="st" hint-placeholder-count="4">
+<li style="border: 1px solid #ececec; display: flex; flex-direction: column">
+<div style="background: #eef6fb; height: 150px; display: flex; align-items: center; justify-content: center"><span style="width: 112px; height: 112px; border-radius: 50%; background: #a9d6e5; display: flex; align-items: center; justify-content: center; font-family: 'Oswald', sans-serif; font-size: 58px; color: #013366">{{st.n}}</span></div>
+<div style="padding: 18px 18px 22px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 16px; font-weight: 700">{{st.title}}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55">{{st.text}}</p>
+</div>
+</li>
+</template>
+</ol>
+
+<h2 style="margin: 56px 0 0; font-size: 22px; font-weight: 500; color: #013366">Vill du veta mer om våra tjänster inom fastighetsförvaltning?</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65">Vi erbjuder tjänster i hela Stockholm, Järfälla, Haninge, Täby, Tyresö, Solna, Upplands Väsby, Upplands-Bro, Sollentuna och Nacka. <a href="Kontakt.html">Fyll i vårt formulär</a>, så hör vi av oss!</p>
+
+<h2 style="margin: 40px 0 10px; font-size: 30px; font-weight: 500; color: #013366">Vanliga frågor om fastighetsförvaltning</h2>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<template data-sc-for list="{{faqs}}" as="f" hint-placeholder-count="12">
+<div style="background: #f7f7f7; border-bottom: 1px solid #e8e8e8">
+<button class="faq" type="button" aria-expanded="{{f.open}}" onClick="{{f.toggle}}" style="width: 100%; min-height: 56px; display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 0; background: transparent; font-family: inherit; font-size: 16px; font-weight: 700; color: #333333; text-align: left; cursor: pointer">
+<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" style="{{f.chevron}}"><path d="m9 6 6 6-6 6"></path></svg>
+<span>{{f.q}}</span>
+</button>
+<template data-sc-if value="{{f.open}}" hint-placeholder-val="{{false}}">
+<p style="margin: 0; padding: 0 16px 18px 40px; font-size: 15px; line-height: 1.6">{{f.a}}</p>
+</template>
+</div>
+</template>
+</div>
+
+<h2 style="margin: 48px 0 6px; font-size: 30px; font-weight: 500; color: #013366">Fler tjänster för bostadsrättsföreningar i Stockholm</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px">
+<template data-sc-for list="{{more}}" as="c" hint-placeholder-count="4">
+<article style="background: #faf8f3; border: 1px solid #efebe2; display: flex; flex-direction: column">
+<img src="{{c.img}}" alt="" style="display: block; width: 100%; height: 150px; object-fit: cover">
+<div style="padding: 18px 16px 20px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1">
+<h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #333333">{{c.title}}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55">{{c.text}}</p>
+<div style="margin-top: auto; padding-top: 22px; text-align: center"><a class="btn" href="#">Läs mer</a></div>
+</div>
+</article>
+</template>
+</div>
+
+<h2 style="margin: 56px 0 0; font-size: 24px; font-weight: 500; color: #013366">Vi finns nära din bostadsrättsförening</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65">HSB hittar du i hela Stockholm, nära din bostadsrättsförening. Vi erbjuder förvaltningstjänster med lokal anknytning och har bland annat kontor i Solna Business Park, Hammarby Sjöstad, Haninge och centralt i Jakobsberg.</p>
+<div><a class="btn" href="Kontakt.html">Kontakta oss!</a></div>
+</main>
+</div>
+
+<footer style="background: #013366; color: #ffffff; padding: 48px 0 28px">
+<div class="wrap">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,0.7)">
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Vad vill du göra?</h2><a href="KopBostad.html">Sök bostad</a><a href="#">Sök brf</a><a href="OldMedlem.html">Bli medlem</a><a href="#">Börja bospara</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">För brf:er</h2><a href="Forvaltning.html">Köp fastighetsförvaltning</a><a href="#">HSB-ledamot</a><a href="#">Kunskapsbank</a><a href="#">Kurser för styrelseledamöter</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Om oss</h2><a href="#">Om HSB Stockholm</a><a href="#">Jobba hos oss</a><a href="#">Press</a><a href="#">Utmärkelser och priser</a><a href="#">Hållbarhet</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Vår webbplats</h2><a href="#">Vår personuppgiftspolicy</a><a href="#">Om personuppgifter i HSB</a><a href="#">Informationssäkerhet i HSB</a><a href="#">In English</a><a href="#">Tillgänglighetsredogörelse</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Mitt HSB</h2><a href="#">Logga in i Mitt HSB</a></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; padding: 32px 0; border-bottom: 1px solid rgba(255,255,255,0.7); font-size: 13px; line-height: 1.6">
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Frågor och svar</h2><a href="#">Sök svar på vanliga frågor</a></div>
+<div style="display: flex; flex-direction: column"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Kontakt</h2><a href="Kontakt.html">Kontakta oss</a><a href="Kontakt.html">Gör en felanmälan</a><a href="#">Offertförfrågan</a></div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Kund- och medlemsservice</h2>Telefon: 010-442 11 00<br>måndag-torsdag: 08:00-16:00<br>fredag: 08:00-15:30</div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Växel</h2>010-442 10 00<br>Vardagar: 08:00-16:30</div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Postadress</h2>HSB Stockholm<br>Box 1385<br>171 27 Solna</div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; padding-top: 18px">
+<div style="display: flex; gap: 10px">
+<a href="#" aria-label="Facebook" style="width: 32px; height: 32px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="#013366" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v9h4v-9h3l1-4h-4V8.8c0-.5.3-.8 1-.8Z"></path></svg></a>
+<a href="#" aria-label="YouTube" style="width: 32px; height: 32px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="#013366" aria-hidden="true"><path d="M22 8.2c-.2-1.5-1-2.5-2.5-2.7C17.2 5.2 12 5.2 12 5.2s-5.2 0-7.5.3C3 5.7 2.2 6.7 2 8.2 1.8 9.6 1.8 12 1.8 12s0 2.4.2 3.8c.2 1.5 1 2.5 2.5 2.7 2.3.3 7.5.3 7.5.3s5.2 0 7.5-.3c1.5-.2 2.3-1.2 2.5-2.7.2-1.4.2-3.8.2-3.8s0-2.4-.2-3.8ZM10 15V9l5.2 3L10 15Z"></path></svg></a>
+<a href="#" aria-label="Instagram" style="width: 32px; height: 32px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#013366" stroke-width="2.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></a>
+<a href="#" aria-label="LinkedIn" style="width: 32px; height: 32px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="#013366" aria-hidden="true"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm4 6h3.8v1.7c.5-1 1.9-2 3.9-2 4.1 0 4.3 2.7 4.3 6.2V21h-4v-5.4c0-1.5 0-3.3-2-3.3s-2.1 1.5-2.1 3.2V21H10z"></path></svg></a>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-size: 15px"><a href="#">Cookieinställningar</a><a href="#">Läs mer om cookies här</a></div>
+</div>
+<div style="text-align: center; padding-top: 16px; font-size: 15px"><a href="#">Till toppen av sidan</a></div>
+</div>
+</footer>
+
+</div>
+</template>
+<script id="dc-logic" type="text/plain">
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const dd = !!s.dd;
+const menu = !!s.menu;
+const openFaq = s.openFaq === undefined ? -1 : s.openFaq;
+const side = [
+{ label: 'Fastighetsförvaltare', more: true }, { label: 'Underhållsplan brf', more: false }, { label: 'Ekonomisk förvaltning', more: true },
+{ label: 'Tre tjänster i ett paket', more: false }, { label: 'Energioptimering och drift', more: true }, { label: 'Fastighetsservice / fastighetsskötsel', more: false },
+{ label: 'Teknisk förvaltning', more: false }, { label: 'Projektledning och byggledning', more: true }, { label: 'Utemiljö och innergård', more: true },
+{ label: 'Medlemskap', more: false }, { label: 'Ramavtal & samarbetspartners', more: false }, { label: 'Offertförfrågan', more: false }
+];
+const help = [
+{ img: 'assets/33f5588144fa1b582d24e8d956e349be.jpg', title: 'Fastighetsförvaltare', text: 'Få all expertis och kontaktnät en styrelse behöver.' },
+{ img: 'assets/fe50f83cede5518fef4c548fc9538f01.jpg', title: 'Ekonomisk förvaltning', text: 'Få hjälp med alla delar som rör föreningens ekonomi.' },
+{ img: 'assets/5262a17b0a9be0bd7d82b6f9c8001687.jpg', title: 'Underhållsplan', text: 'Vi hjälper er att göra en långsiktig plan för kommande underhållsbehov och investeringar.' },
+{ img: 'assets/99f7127e48ff1f4cd97d823a56359eed.jpg', title: 'Utemiljö och innergård', text: 'Vi hjälper er att lyfta er utemiljö till en helt ny nivå.' }
+];
+const steps = [
+{ n: '1', title: 'Kontakt och offert', text: 'Kontakta oss för rådgivning och offert. Tillsammans tittar vi på vilken förvaltning just er bostadsrättsförening behöver.' },
+{ n: '2', title: 'Smidig övergång', text: 'Vi tar dialogen med era befintliga leverantörer inför övergången och säkerställer att vi får allt vi behöver.' },
+{ n: '3', title: 'Uppstartsmöte', text: 'Ett dedikerat team från oss hjälper er att komma igång. Ni får kontakt med de medarbetare som arbetar med just er förening.' },
+{ n: '4', title: 'Löpande avstämningar', text: 'Vi har löpande avstämningar och kan justera avtalet under kontraktstiden om era behov förändras.' }
+];
+const qs = ['Vad är fastighetsförvaltning?', 'Hur väljer man rätt bolag för fastighetsförvaltning i Stockholm?', 'Måste man vara medlem i HSB för att få hjälp med fastighetsförvaltning?', 'Erbjuder HSB Stockholm flexibla avtal?', 'Hur påverkar smart fastighetsförvaltning fastighetens marknadsvärde?', 'Vad ingår i en helhetslösning för fastighetsförvaltning?', 'Finns det digitala lösningar för att hantera ärenden?', 'Vilka olika typer av fastighetsförvaltning finns att handla upp?', 'Vad innebär totalförvaltning av en fastighet?', 'När tjänar bostadsrättsföreningar på att lägga ut fastighetsförvaltning på entreprenad?', 'Hur beräknas kostnaden för fastighetsförvaltning i Stockholm?', 'Skiljer sig priset på fastighetsförvaltning mellan innerstaden och kranskommunerna?'];
+const answers = { 0: 'Att förvalta en fastighet handlar om att se till att fastigheterna är i gott skick och att eventuella problem åtgärdas snabbt – från reparationer och underhåll till förhandlingar med leverantörer och entreprenörer.' };
+const faqs = qs.map((q, i) => ({
+q: q, a: answers[i] || '[SVAR]',
+open: i === openFaq,
+chevron: i === openFaq ? 'flex: 0 0 12px; transform: rotate(90deg)' : 'flex: 0 0 12px',
+toggle: () => this.setState({ openFaq: i === openFaq ? -1 : i })
+}));
+const more = [
+{ img: 'assets/967595f17be6629d7ebe94eb4d50108e.jpg', title: 'Energioptimering och drift', text: 'Hållbara lösningar - både bra för er ekonomi och för miljön' },
+{ img: 'assets/e4f61bc4653081d21989c63a939563ed.jpg', title: 'Projekt- och byggledning', text: 'Få hjälp med stora renoveringar och byggnationer.' },
+{ img: 'assets/d14d11db57a261e32d57ac2f7a224e90.jpg', title: 'Stambyte och relining', text: 'Ett stort jobb som kräver stora beslut. Vi hjälper er.' },
+{ img: 'assets/4818107dea605183c8c503ec9076afeb.jpg', title: 'Skapa bostadsrätter', text: 'Undvik fällorna och öka fastighetens värde maximalt.' }
+];
+return {
+dd: dd, menu: menu,
+ddChevron: dd ? 'transform: rotate(180deg)' : '',
+toggleDd: () => this.setState({ dd: !dd }),
+toggleMenu: () => this.setState({ menu: !menu }),
+side: side, help: help, steps: steps, faqs: faqs, more: more
+};
+}
+}
+</script>
+<script src="morphdom.min.js"></script>
+<script src="dc-static.js"></script>
+</body>
+</html>

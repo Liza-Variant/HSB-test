@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunskapsbank – nya hsb.se</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#013366}a:hover{color:#0c4a8a}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;border-radius:6px;background:#013366;color:#ffffff;text-decoration:none;font-size:16px;font-weight:500;box-sizing:border-box}
+.btn:hover{background:#0c4a8a;color:#ffffff}
+.btn-o{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:6px;border:2px solid #013366;background:#ffffff;color:#013366;text-decoration:none;font-size:16px;font-weight:500;box-sizing:border-box}
+.btn-o:hover{background:#ebf4ff;color:#013366}
+.more{font-size:15px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.pop{font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.card{display:flex;flex-direction:column;background:#ffffff;border:1px solid #e3e7ec;border-radius:10px;overflow:hidden;text-decoration:none;color:#3a4651}
+.card:hover{border-color:#013366;color:#3a4651}
+button.topic{display:flex;flex-direction:column;gap:6px;padding:18px 20px;background:#ffffff;border:1px solid #e3e7ec;border-radius:10px;text-align:left;font-family:inherit;cursor:pointer;color:#3a4651}
+button.topic:hover{border-color:#013366}
+button.showmore:hover{background:#ebf4ff}
+.dl{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:6px;border:1px solid #013366;color:#013366;text-decoration:none;font-size:14px;font-weight:500}
+.dl:hover{background:#ebf4ff;color:#013366}
+input:focus{outline:2px solid #0c3a6e;outline-offset:1px}
+a:focus-visible,button:focus-visible{outline:2px solid #0c3a6e;outline-offset:2px}
+.pt-btn{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:6px;border:1px solid #013366;box-sizing:border-box;background:#ffffff;color:#013366;text-decoration:none;font-family:'Ubuntu',sans-serif;font-size:14px;font-weight:400;white-space:nowrap}
+.pt-btn:hover{background:#ebf4ff;color:#013366}
+
+.nh-seg a{display:inline-flex;align-items:center;height:32px;padding:0 14px;border-radius:16px;font-size:13px;font-weight:500;color:#013366;text-decoration:none;white-space:nowrap}
+.nh-seg a:hover{background:#dbe5ef;color:#013366}
+.nh-seg a.on{background:#013366;color:#ffffff}
+.nh-seg a.on:hover{background:#013366;color:#ffffff}
+.nh-util{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;color:#013366;text-decoration:none}
+.nh-util:hover{text-decoration:underline;color:#013366}
+.nh-login{display:inline-flex;align-items:center;height:40px;padding:0 20px;border-radius:20px;background:#013366;color:#ffffff;font-size:15px;font-weight:500;text-decoration:none}
+.nh-login:hover{background:#0c4a8a;color:#ffffff}
+.nh-nav a{flex:0 0 auto;display:flex;align-items:center;height:48px;box-sizing:border-box;border-bottom:3px solid transparent;font-size:16px;font-weight:500;color:#3a4651;text-decoration:none;white-space:nowrap}
+.nh-nav a:hover{color:#013366;border-bottom-color:#b8c7d6}
+.nh-nav a.on{color:#013366;font-weight:700;border-bottom-color:#013366}
+.nh-nav a.on:hover{border-bottom-color:#013366}
+@media (max-width: 640px){.nh-util .lbl{display:none}}
+footer a{color:#ffffff;text-decoration:none}footer a:hover{text-decoration:underline;color:#ffffff}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+
+<div style="width: 100%; box-sizing: border-box; overflow-x: hidden; background: #ffffff; font-family: 'Ubuntu', sans-serif; color: #1f2933">
+<div role="region" aria-label="Ny webbplats" style="background: #ffffff; border-bottom: 1px solid #dfe3e8; padding: 8px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 24px; font-family: 'Ubuntu', sans-serif">
+<p style="margin: 0; font-size: 16px; color: #1f2933; text-align: center">Tack för att du provar nya HSB.se. <a href="#" style="color: #013366; text-decoration: underline; text-underline-offset: 3px">Ge oss feedback.</a></p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px"><a class="pt-btn" href="BoIHSB.html">Tillbaka till hsb.se</a></div>
+</div>
+
+<header style="background: #ffffff; border-bottom: 1px solid #dfe3e8">
+<div style="display: flex; align-items: flex-start; gap: 16px 28px; padding: 14px max(24px, calc(50% - 627px)) 0; box-sizing: border-box">
+<a href="NyStart.html" aria-label="HSB – till startsidan" style="flex: 0 0 auto; display: block; margin-top: 4px"><img src="assets/b06051dcc4ad91de0be1c4f34c4494b2.png" alt="HSB – där möjligheterna bor" style="display: block; width: 86px; height: 60px"></a>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px">
+<nav class="nh-seg" aria-label="Målgrupp" style="display: inline-flex; padding: 4px; border-radius: 20px; background: #eef2f6">
+<a href="NyStart.html" class="on" aria-current="page">Privat</a><a href="BrfStart.html">Brf och fastighetsägare</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 20px">
+<a class="nh-util" href="Kunskapsbank.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><span class="lbl">Sök</span></a>
+<a class="nh-util" href="BoHosOss.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span class="lbl">Kontakta oss</span></a>
+<a class="nh-login" href="#">Logga in</a>
+</div>
+</div>
+<nav class="nh-nav" aria-label="Huvudmeny" style="display: flex; gap: 30px; overflow-x: auto">
+<a href="NyStart.html">Start</a><a href="KopBostad.html">Sök bostad</a><a href="MedlemPrivat.html">Medlem</a><a href="Bospara.html">Bospara</a><a href="BoHosOss.html">Bo i HSB</a><a href="Kunskapsbank.html" class="on" aria-current="page">Kunskapsbank</a>
+</nav>
+</div>
+</div>
+</header>
+
+<section style="background: #d5e8f0; padding: 64px max(24px, calc(50% - 528px)) 72px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #3f5f6e">Kunskapsbank · Privat</span>
+<h1 style="margin: 12px 0 16px; max-width: 560px; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; font-weight: 700; color: #013366; letter-spacing: -0.01em">Kunskap för ditt boende</h1>
+<p style="margin: 0 0 28px; max-width: 520px; font-size: 18px; line-height: 1.6; color: #2c3a46">Guider, artiklar och checklistor från HSB:s experter – för dig som ska köpa, bo eller renovera.</p>
+<form role="search" style="margin: 0; max-width: 560px">
+<label style="position: relative; display: block">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Sök i kunskapsbanken</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b6670" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="position: absolute; left: 16px; top: 17px"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+<input type="search" placeholder="Vad vill du veta? T.ex. renovera badrum" style="width: 100%; height: 52px; box-sizing: border-box; padding: 0 16px 0 44px; border: 1px solid #8a97a3; border-radius: 8px; font-family: inherit; font-size: 16px; color: #1f2933; background: #ffffff">
+</label>
+</form>
+<p style="margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; color: #2c3a46">Populära sökningar: <a class="pop" href="#guider">Köpa bostadsrätt</a><a class="pop" href="Bospara.html">Bospara</a><a class="pop" href="#guider">Renovera</a><a class="pop" href="#guider">Månadsavgift</a><a class="pop" href="#guider">Andrahand</a></p>
+</section>
+
+<section style="padding: 72px max(24px, calc(50% - 528px)) 56px">
+<h2 style="margin: 0 0 24px; font-size: 32px; font-weight: 700; color: #013366">Ämnen</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
+<template data-sc-for list="{{topicCards}}" as="t" hint-placeholder-count="6">
+<button class="topic" type="button" aria-pressed="{{t.on}}" onClick="{{t.pick}}" style="{{t.style}}">
+<span style="display: flex; justify-content: space-between; gap: 10px; width: 100%"><span style="font-size: 17px; font-weight: 700; color: #013366">{{t.name}}</span><span style="font-size: 13px; color: #5b6670">{{t.count}} st</span></span>
+<span style="font-size: 14px; line-height: 1.5">{{t.desc}}</span>
+</button>
+</template>
+</div>
+</section>
+
+<section id="guider" style="background: #f7f6f2; padding: 64px max(24px, calc(50% - 528px)) 72px">
+<a class="card" href="#" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); margin-bottom: 64px">
+<img src="assets/271e72a901b48e7a698ceb8eeaf16deb.jpg" alt="" style="display: block; width: 100%; height: 100%; min-height: 260px; object-fit: cover">
+<div style="padding: 36px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5f7d8b">Utvalt · Köpa och sälja · 9 min</span>
+<span style="font-size: 28px; line-height: 1.2; font-weight: 700; color: #013366">Köpa bostadsrätt – steg för steg</span>
+<span style="font-size: 16px; line-height: 1.6">Allt du behöver veta innan du köper – från budget och lånelöfte till visning, budgivning och tillträde.</span>
+<span style="font-size: 15px; font-weight: 500; color: #013366; text-decoration: underline">Läs guiden →</span>
+</div>
+</a>
+
+<h2 style="margin: 0 0 18px; font-size: 32px; font-weight: 700; color: #013366">Guider och artiklar</h2>
+<div role="group" aria-label="Filtrera på ämne" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px">
+<span style="width: 64px; font-size: 14px; color: #3a4651">Ämne:</span>
+<template data-sc-for list="{{topicChips}}" as="c" hint-placeholder-count="7"><button type="button" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="{{c.style}}">{{c.name}}</button></template>
+</div>
+<div role="group" aria-label="Filtrera på format" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px">
+<span style="width: 64px; font-size: 14px; color: #3a4651">Format:</span>
+<template data-sc-for list="{{formatChips}}" as="c" hint-placeholder-count="5"><button type="button" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="{{c.style}}">{{c.name}}</button></template>
+</div>
+<p aria-live="polite" style="margin: 0 0 20px; font-size: 14px; color: #5b6670">Visar {{shown}} av {{total}} st</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px">
+<template data-sc-for list="{{articles}}" as="a" hint-placeholder-count="9">
+<a class="card" href="#">
+<img src="{{a.img}}" alt="" style="display: block; width: 100%; height: 140px; object-fit: cover">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1">
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; color: #5b6670"><span style="padding: 2px 8px; border: 1px solid #013366; border-radius: 10px; color: #013366; font-weight: 700">{{a.format}}</span>{{a.topic}} · {{a.min}} min</span>
+<span style="font-size: 17px; line-height: 1.3; font-weight: 700; color: #013366">{{a.title}}</span>
+<span style="font-size: 14px; line-height: 1.55">{{a.text}}</span>
+<span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 500; color: #013366; text-decoration: underline">{{a.cta}}</span>
+</div>
+</a>
+</template>
+</div>
+<template data-sc-if value="{{empty}}" hint-placeholder-val="{{false}}">
+<p style="margin: 0; padding: 20px; border-radius: 8px; background: #ffffff; font-size: 15px">Inga träffar för den kombinationen. Prova ett annat ämne eller format.</p>
+</template>
+<template data-sc-if value="{{canMore}}" hint-placeholder-val="{{true}}">
+<div style="text-align: center; margin-top: 28px"><button class="showmore" type="button" onClick="{{showMore}}" style="height: 48px; padding: 0 24px; border-radius: 6px; border: 2px solid #013366; background: #ffffff; font-family: inherit; font-size: 15px; font-weight: 500; color: #013366; cursor: pointer">Visa fler ({{rest}} till) +</button></div>
+</template>
+</section>
+
+<section style="padding: 72px max(24px, calc(50% - 528px))">
+<h2 style="margin: 0 0 8px; font-size: 32px; font-weight: 700; color: #013366">Checklistor att ladda ner</h2>
+<p style="margin: 0 0 24px; font-size: 16px; color: #3a4651">Praktiska checklistor för köp, flytt och vardagen i din bostadsrätt.</p>
+<div style="border-top: 1px solid #e3e7ec">
+<template data-sc-for list="{{lists}}" as="l" hint-placeholder-count="5">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; padding: 14px 0; border-bottom: 1px solid #e3e7ec">
+<span style="font-size: 16px">{{l.name}}</span>
+<span style="display: flex; align-items: center; gap: 14px; font-size: 13px; color: #5b6670">{{l.meta}}<a class="dl" href="#">Ladda ner <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"></path><path d="m6 11 6 6 6-6"></path><path d="M5 20h14"></path></svg></a></span>
+</div>
+</template>
+</div>
+</section>
+
+<section style="background: #d5e8f0; padding: 56px max(24px, calc(50% - 528px)); display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 30px; font-weight: 700; color: #013366">Hittar du inte svaret?</h2>
+<p style="margin: 0; max-width: 480px; font-size: 16px; line-height: 1.6; color: #2c3a46">Som medlem i HSB får du rådgivning, förtur och erbjudanden. Våra experter hjälper dig med frågor om ditt boende.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn" href="MedlemPrivat.html">Bli medlem</a><a class="btn-o" href="BoHosOss.html">Kontakta oss</a></div>
+</section>
+<p style="margin: 0; padding: 22px max(24px, calc(50% - 528px)); font-size: 15px; color: #3a4651">Sitter du i en brf-styrelse? <a class="more" href="MedlemBrf.html">Till kunskapsbanken för brf →</a></p>
+
+<footer style="background: #013366; color: #ffffff; padding: 64px max(24px, calc(50% - 528px)) 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Om oss</h2>
+<a href="NyStart.html">Om HSB</a><a href="#">Om HSB-föreningen</a><a href="#">Våra brf:er</a><a href="#">Bostadspolitik</a><a href="#">Hållbarhet</a><a href="#">Hur du kan påverka</a><a href="#">Utmärkelser och priser</a><a href="#">Press</a><a href="#">Jobba hos oss</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Vad vill du göra?</h2>
+<a href="KopBostad.html">Sök bostad</a><a href="#">Sök parkering</a><a href="MedlemPrivat.html">Bli medlem</a><a href="Bospara.html">Börja bospara</a><a href="#">Logga in</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">HSB genom livet</h2>
+<a href="#">Flytta hemifrån</a><a href="#">Förälder</a><a href="#">Mitt i livet</a><a href="#">Pensionär</a><a href="#">När något oförutsett händer</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Kontakt</h2>
+<a href="BoHosOss.html">Vanliga frågor</a><a href="BoHosOss.html">Kontakta oss</a><a href="BoHosOss.html">Felanmälan</a><a href="#">Logga in</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Om webbplatsen</h2>
+<a href="#">Hantera dina cookies</a><a href="#">Om personuppgifter</a><a href="#">Tillgänglighetsredogörelse</a><a href="#">Tyck till</a>
+</div>
+</div>
+<div style="margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.3); display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; font-size: 14px">
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="assets/b06051dcc4ad91de0be1c4f34c4494b2.png" alt="HSB" style="display: block; width: 52px; height: 36px; background: #ffffff; border-radius: 4px; padding: 3px; object-fit: contain">
+<span>© 2026 HSB Riksförbund</span>
+</div>
+<div style="display: flex; gap: 20px"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+</div>
+</footer>
+
+</div>
+</template>
+<script id="dc-logic" type="text/plain">
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const topic = s.topic || 'Alla';
+const format = s.format || 'Alla';
+const all = !!s.all;
+const IM = ['assets/271e72a901b48e7a698ceb8eeaf16deb.jpg', 'assets/48ed392e110aa437c82fa97db0548537.jpg', 'assets/26c9eae35ce5475e0e71854fb3fd773a.jpg', 'assets/cc063dab0442e5be1d64b389a67ab249.jpg', 'assets/ac325c129c6e3208bb90773b10b98c72.jpg', 'assets/3dac95a6b7abcfb22a37a4cdc342e186.jpg', 'assets/c81b2065aa1761e4ef1a9f59aa8d954d.jpg', 'assets/38e4fdcb7535271271ab5a727be5d17a.jpg'];
+const T = [
+{ name: 'Köpa och sälja', desc: 'Från visning till tillträde – och när det är dags att flytta vidare.' },
+{ name: 'Bostadsrätt och ekonomi', desc: 'Avgifter, lån och vad det innebär att äga en bostadsrätt.' },
+{ name: 'Renovera och inreda', desc: 'Vad du får göra själv och hur du planerar rätt.' },
+{ name: 'Hållbart boende', desc: 'Enkla sätt att spara energi och leva mer hållbart.' },
+{ name: 'Trygghet hemma', desc: 'Brandsäkerhet, försäkring och ett tryggt hem.' },
+{ name: 'Bospara och medlemskap', desc: 'Så fungerar bosparande, förtur och medlemsförmåner.' }
+];
+const A = [
+['Guide', 0, 9, 'Köpa bostadsrätt – steg för steg', 'Från visning till tillträde – och när det är dags att flytta vidare.'],
+['Checklista', 0, 3, 'Frågor att ställa på visningen', 'Det här är bra att fråga mäklaren och föreningen.'],
+['Artikel', 1, 5, 'Månadsavgiften – vad betalar du för?', 'Så fördelas avgiften och vad som påverkar den.'],
+['Artikel', 2, 5, 'Vad får du renovera själv?', 'Vad du får göra själv och hur du planerar rätt.'],
+['Guide', 5, 5, 'Så fungerar bosparande', 'Så fungerar bosparande, förtur och medlemsförmåner.'],
+['Guide', 0, 7, 'Så läser du föreningens årsredovisning innan köp', 'Nyckeltalen som visar hur föreningen mår.'],
+['Artikel', 0, 6, 'Sälja din bostadsrätt', 'Från värdering till överlåtelse.'],
+['Artikel', 1, 4, 'Vad är en bostadsrätt?', 'Avgifter, lån och vad det innebär att äga en bostadsrätt.'],
+['Guide', 1, 8, 'Bolån och kontantinsats', 'Så räknar du på boendekostnaden innan du lägger bud.'],
+['Guide', 2, 6, 'Renovera badrummet rätt', 'Tillstånd, behöriga hantverkare och fuktsäkerhet.'],
+['Checklista', 2, 2, 'Innan du river en vägg', 'Det här behöver styrelsen veta först.'],
+['Artikel', 3, 4, 'Spara energi hemma', 'Enkla vanor som sänker förbrukningen.'],
+['Film', 3, 3, 'Så sorterar du rätt i miljörummet', 'Vad som ska var – och varför det spelar roll.'],
+['Artikel', 4, 4, 'Brandsäkert hem', 'Brandvarnare, brandsläckare och utrymningsväg.'],
+['Guide', 4, 5, 'Hemförsäkring och bostadsrättstillägg', 'Vad som ingår och när du behöver tillägget.'],
+['Checklista', 4, 2, 'Inför semestern', 'Det här kollar du innan du åker iväg.'],
+['Artikel', 5, 4, 'Dina förmåner som medlem', 'Rådgivning, rabatter och möjligheten att påverka.']
+];
+const ctaFor = { Guide: 'Läs guiden →', Artikel: 'Läs artikeln →', Checklista: 'Öppna checklistan →', Film: 'Se filmen →' };
+const items = A.map((a, i) => ({ format: a[0], topic: T[a[1]].name, min: a[2], title: a[3], text: a[4], img: IM[i % IM.length], cta: ctaFor[a[0]] }));
+const filtered = items.filter(a => (topic === 'Alla' || a.topic === topic) && (format === 'Alla' || a.format === format));
+const visible = all ? filtered : filtered.slice(0, 9);
+const chip = 'height: 36px; padding: 0 14px; border-radius: 18px; font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer; ';
+const onS = 'border: 1px solid #013366; background: #013366; color: #ffffff';
+const offS = 'border: 1px solid #c9d3dd; background: #ffffff; color: #013366';
+const topicChips = ['Alla'].concat(T.map(t => t.name)).map(n => ({ name: n, on: n === topic, style: chip + (n === topic ? onS : offS), pick: () => this.setState({ topic: n, all: false }) }));
+const formatChips = ['Alla', 'Guide', 'Artikel', 'Checklista', 'Film'].map(n => ({ name: n, on: n === format, style: chip + (n === format ? onS : offS), pick: () => this.setState({ format: n, all: false }) }));
+const topicCards = T.map(t => ({
+name: t.name, desc: t.desc, on: t.name === topic,
+count: items.filter(a => a.topic === t.name).length,
+style: t.name === topic ? 'border-color: #013366; box-shadow: inset 0 0 0 1px #013366' : '',
+pick: () => this.setState({ topic: t.name === topic ? 'Alla' : t.name, all: false })
+}));
+return {
+topicCards: topicCards, topicChips: topicChips, formatChips: formatChips,
+articles: visible, shown: visible.length, total: filtered.length, empty: filtered.length === 0,
+canMore: filtered.length > visible.length, rest: filtered.length - visible.length,
+showMore: () => this.setState({ all: true }),
+lists: [
+{ name: 'Checklista inför visning', meta: 'PDF · 1 sida' },
+{ name: 'Flyttchecklista', meta: 'PDF · 2 sidor' },
+{ name: 'Ansökan om andrahandsuthyrning', meta: 'PDF · 1 sida' },
+{ name: 'Anmälan om renovering', meta: 'PDF · 1 sida' },
+{ name: 'Brandsäkert hem', meta: 'PDF · 1 sida' }
+]
+};
+}
+}
+</script>
+<script src="morphdom.min.js"></script>
+<script src="dc-static.js"></script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>För styrelsen – nya hsb.se</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+.todo{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 0;border-bottom:1px solid #e3e7ec;font-size:15px;color:#1f2933;cursor:pointer}
+.todo input{width:20px;height:20px;accent-color:#013366;flex:0 0 20px}
+a{color:#013366}a:hover{color:#0c4a8a}
+.wr{padding-left:max(24px, calc(50% - 528px));padding-right:max(24px, calc(50% - 528px))}
+.eb{font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#5f7d8b}
+.h2{margin:0;font-size:32px;line-height:1.2;font-weight:700;color:#013366}
+.lead{margin:0;max-width:540px;font-size:16px;line-height:1.6;color:#3a4651}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;border-radius:6px;border:0;background:#013366;color:#ffffff;text-decoration:none;font-family:inherit;font-size:16px;font-weight:500;box-sizing:border-box;cursor:pointer}
+.btn:hover{background:#0c4a8a;color:#ffffff}
+.btn-o{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:6px;border:2px solid #013366;background:#ffffff;color:#013366;text-decoration:none;font-family:inherit;font-size:16px;font-weight:500;box-sizing:border-box;cursor:pointer}
+.btn-o:hover{background:#ebf4ff;color:#013366}
+.btn-w{display:inline-flex;align-items:center;height:48px;padding:0 24px;border-radius:6px;background:#ffffff;color:#013366;text-decoration:none;font-size:16px;font-weight:500}
+.btn-w:hover{background:#ebf4ff;color:#013366}
+.btn-ow{display:inline-flex;align-items:center;height:48px;padding:0 22px;border-radius:6px;border:2px solid #ffffff;color:#ffffff;text-decoration:none;font-size:16px;font-weight:500;box-sizing:border-box}
+.btn-ow:hover{background:rgba(255,255,255,0.12);color:#ffffff}
+.more{font-size:15px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.card{display:flex;flex-direction:column;background:#ffffff;border:1px solid #e3e7ec;border-radius:10px;overflow:hidden;text-decoration:none;color:#3a4651}
+a.card:hover{border-color:#013366;color:#3a4651}
+.tile{display:flex;flex-direction:column;gap:8px;padding:22px;background:#f2f5f8;border-radius:10px;color:#3a4651}
+.row-link{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:8px;background:#f2f5f8;text-decoration:none;color:#1f2933}
+.row-link:hover{background:#e6edf4;color:#1f2933}
+.dl{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:6px;border:1px solid #013366;color:#013366;text-decoration:none;font-size:14px;font-weight:500}
+.dl:hover{background:#ebf4ff;color:#013366}
+.pop{font-size:14px;text-decoration:underline;text-underline-offset:3px}
+button.faq:hover{background:#f7f9fc}
+button.showmore:hover{background:#ebf4ff}
+button.topic{display:flex;flex-direction:column;gap:6px;padding:18px 20px;background:#ffffff;border:1px solid #e3e7ec;border-radius:10px;text-align:left;font-family:inherit;cursor:pointer;color:#3a4651}
+button.topic:hover{border-color:#013366}
+.regbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:12px 18px;border-radius:8px;background:#013366;color:#ffffff;font-size:15px;font-weight:500}
+.regbar select{height:40px;padding:0 12px;border:0;border-radius:20px;font-family:inherit;font-size:14px;color:#013366;background:#ffffff}
+.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:#1f2933}
+.field input,input.inp{height:48px;box-sizing:border-box;padding:0 14px;border:1px solid #8a97a3;border-radius:6px;font-family:inherit;font-size:16px;color:#1f2933;background:#ffffff}
+select{font-family:inherit}
+input:focus,select:focus{outline:2px solid #0c3a6e;outline-offset:1px}
+a:focus-visible,button:focus-visible{outline:2px solid #0c3a6e;outline-offset:2px}
+
+.pt-btn{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:6px;border:1px solid #013366;box-sizing:border-box;background:#ffffff;color:#013366;text-decoration:none;font-family:'Ubuntu',sans-serif;font-size:14px;font-weight:400;white-space:nowrap}
+.pt-btn:hover{background:#ebf4ff;color:#013366}
+
+.nh-seg a{display:inline-flex;align-items:center;height:32px;padding:0 14px;border-radius:16px;font-size:13px;font-weight:500;color:#013366;text-decoration:none;white-space:nowrap}
+.nh-seg a:hover{background:#dbe5ef;color:#013366}
+.nh-seg a.on{background:#013366;color:#ffffff}
+.nh-seg a.on:hover{background:#013366;color:#ffffff}
+.nh-util{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;color:#013366;text-decoration:none}
+.nh-util:hover{text-decoration:underline;color:#013366}
+.nh-login{display:inline-flex;align-items:center;height:40px;padding:0 20px;border-radius:20px;background:#013366;color:#ffffff;font-size:15px;font-weight:500;text-decoration:none}
+.nh-login:hover{background:#0c4a8a;color:#ffffff}
+.nh-nav a{flex:0 0 auto;display:flex;align-items:center;height:48px;box-sizing:border-box;border-bottom:3px solid transparent;font-size:16px;font-weight:500;color:#3a4651;text-decoration:none;white-space:nowrap}
+.nh-nav a:hover{color:#013366;border-bottom-color:#b8c7d6}
+.nh-nav a.on{color:#013366;font-weight:700;border-bottom-color:#013366}
+.nh-nav a.on:hover{border-bottom-color:#013366}
+@media (max-width: 640px){.nh-util .lbl{display:none}}
+footer a{color:#ffffff;text-decoration:none}footer a:hover{text-decoration:underline;color:#ffffff}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+
+<div style="width: 100%; box-sizing: border-box; overflow-x: hidden; background: #ffffff; font-family: 'Ubuntu', sans-serif; color: #1f2933">
+<div role="region" aria-label="Ny webbplats" style="background: #ffffff; border-bottom: 1px solid #dfe3e8; padding: 8px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 24px; font-family: 'Ubuntu', sans-serif">
+<p style="margin: 0; font-size: 16px; color: #1f2933; text-align: center">Tack för att du provar nya HSB.se. <a href="#" style="color: #013366; text-decoration: underline; text-underline-offset: 3px">Ge oss feedback.</a></p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px"><a class="pt-btn" href="Forvaltning.html">Tillbaka till hsb.se</a></div>
+</div>
+
+<header style="background: #ffffff; border-bottom: 1px solid #dfe3e8">
+<div style="display: flex; align-items: flex-start; gap: 16px 28px; padding: 14px max(24px, calc(50% - 627px)) 0; box-sizing: border-box">
+<a href="BrfStart.html" aria-label="HSB – till startsidan" style="flex: 0 0 auto; display: block; margin-top: 4px"><img src="assets/b06051dcc4ad91de0be1c4f34c4494b2.png" alt="HSB – där möjligheterna bor" style="display: block; width: 86px; height: 60px"></a>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px">
+<nav class="nh-seg" aria-label="Målgrupp" style="display: inline-flex; padding: 4px; border-radius: 20px; background: #eef2f6">
+<a href="NyStart.html">Privat</a><a href="BrfStart.html" class="on" aria-current="page">Brf och fastighetsägare</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 20px">
+<a class="nh-util" href="BrfKunskapsbank.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><span class="lbl">Sök</span></a>
+<a class="nh-util" href="BoHosOss.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span class="lbl">Kontakta oss</span></a>
+<a class="nh-login" href="#">Logga in</a>
+</div>
+</div>
+<nav class="nh-nav" aria-label="Huvudmeny" style="display: flex; gap: 30px; overflow-x: auto">
+<a href="BrfStart.html">Start</a><a href="BrfForvaltning.html">Fastighetsförvaltning</a><a href="MedlemBrf.html">Brf-medlem</a><a href="BrfRadgivning.html">Rådgivning</a><a href="BrfStyrelsen.html" class="on" aria-current="page">För styrelsen</a><a href="BrfKunskapsbank.html">Kunskapsbanken</a>
+</nav>
+</div>
+</div>
+</header>
+
+<section class="wr" style="background: #d5e8f0; padding-top: 64px; padding-bottom: 64px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<span class="eb" style="color: #3f5f6e">För styrelsen</span>
+<h1 style="margin: 0; font-size: clamp(34px, 5vw, 54px); line-height: 1.05; font-weight: 700; color: #013366; letter-spacing: -0.01em">Att sitta i styrelsen</h1>
+<p class="lead" style="font-size: 17px; color: #2c3a46">Styrelsen leder föreningen mellan stämmorna och ansvarar för ekonomi, fastighet och medlemmarnas bästa. Här får du överblick över uppdraget – och stöd hela året.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px"><a class="btn" href="#">Logga in till Mitt uppdrag</a><a class="btn-o" href="#aret">Styrelsearbetet – 365 dagar</a></div>
+</div>
+<div style="flex: 1 1 360px; background: #ffffff; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 19px; font-weight: 700; color: #013366">Styrelsen ansvarar för att</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 15px; color: #2c3a46">
+<template data-sc-for list="{{resp}}" as="r" hint-placeholder-count="6"><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#013366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 18px; margin-top: 2px"><path d="M20 6 9 17l-5-5"></path></svg>{{r}}</li></template>
+</ul>
+<p style="margin: 6px 0 0; padding-top: 12px; border-top: 1px solid #e3e7ec; font-size: 14px; color: #3a4651">Styrelsen ansvarar gemensamt. Behöver ni stöd? <a href="BrfRadgivning.html" style="font-weight: 500">Styrelsestöd och rådgivning</a></p>
+</div>
+</section>
+
+<section class="wr" style="padding-top: 72px; padding-bottom: 72px">
+<span class="eb">Vem sitter i styrelsen?</span>
+<h2 class="h2" style="margin-top: 10px">Roller och ansvar</h2>
+<p class="lead" style="margin: 10px 0 28px">Ledamöterna väljs på föreningsstämman och fördelar rollerna mellan sig på det konstituerande mötet. I en HSB-förening ingår även en ledamot utsedd av HSB.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px">
+<template data-sc-for list="{{roles}}" as="r" hint-placeholder-count="6">
+<div class="tile">
+<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013366" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg></span>
+<h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #013366">{{r.t}}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55">{{r.d}}</p>
+</div>
+</template>
+</div>
+</section>
+
+<section id="aret" class="wr" style="background: #f7f6f2; padding-top: 72px; padding-bottom: 72px">
+<span class="eb">Styrelseuppdraget 365 dagar</span>
+<h2 class="h2" style="margin-top: 10px">Vad gör styrelsen under året?</h2>
+<p class="lead" style="margin: 10px 0 24px">Styrelsearbetet följer räkenskapsåret och föreningsstämman. Välj en period för att se vad som brukar stå på agendan.</p>
+<div role="tablist" aria-label="Period" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 14px">
+<template data-sc-for list="{{qTabs}}" as="q" hint-placeholder-count="4">
+<button type="button" role="tab" aria-selected="{{q.on}}" onClick="{{q.pick}}" style="{{q.style}}"><span style="display: block; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.8">{{q.months}}</span><span style="display: block; margin-top: 4px; font-size: 16px; font-weight: 700">{{q.title}}</span></button>
+</template>
+</div>
+<div role="tabpanel" style="background: #ffffff; border-radius: 12px; padding: 28px; display: flex; flex-wrap: wrap; gap: 28px 48px">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13px; color: #5b6670">{{q.months}}</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 700; color: #013366">{{q.title}}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3a4651">{{q.text}}</p>
+<p style="margin: 6px 0 0; padding: 14px 16px; border-radius: 8px; background: #eef4fa; font-size: 14px; line-height: 1.55; color: #1f2933"><strong style="color: #013366">HSB:s stöd:</strong> {{q.hsb}}</p>
+</div>
+<div style="flex: 1 1 340px">
+<h4 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; color: #5b6670">Att göra</h4>
+<template data-sc-for list="{{q.todo}}" as="t" hint-placeholder-count="5"><label class="todo"><input type="checkbox">{{t}}</label></template>
+</div>
+</div>
+<p style="margin: 16px 0 0; font-size: 14px; color: #3a4651">Hela årshjulet med påminnelser och mallar finns i <a href="#" style="font-weight: 500">Mitt uppdrag</a>.</p>
+</section>
+
+<section class="wr" style="background: #013366; color: #ffffff; padding-top: 64px; padding-bottom: 64px; display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<span class="eb" style="color: #b9cce0">Mitt uppdrag</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700">Allt för ditt styrelseuppdrag på ett ställe</h2>
+<p style="margin: 0; max-width: 440px; font-size: 16px; line-height: 1.6; color: #dbe6f2">Logga in för att nå föreningens dokument, ekonomi, ärenden och årshjulet – och se vilka utbildningar du är anmäld till.</p>
+<a class="btn-w" href="#" style="margin-top: 6px">Logga in till Mitt uppdrag</a>
+</div>
+<div style="flex: 1 1 400px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px">
+<template data-sc-for list="{{mu}}" as="m" hint-placeholder-count="4"><div style="border: 1px solid rgba(255,255,255,0.35); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 16px; font-weight: 700">{{m.t}}</span><span style="font-size: 14px; line-height: 1.5; color: #dbe6f2">{{m.d}}</span></div></template>
+</div>
+</section>
+
+<section class="wr" style="background: #f7f6f2; padding-top: 72px; padding-bottom: 72px">
+<span class="eb">Utbildningar</span>
+<h2 class="h2" style="margin-top: 10px">Utbildningar för styrelsen</h2>
+<p class="lead" style="margin: 10px 0 28px">Se vilka utbildningar som finns. Logga in för att ta del av hela utbudet, kursmaterial och anmälan.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px">
+<template data-sc-for list="{{courses}}" as="c" hint-placeholder-count="6">
+<a class="card" href="#">
+<img src="{{c.img}}" alt="" style="display: block; width: 100%; height: 130px; object-fit: cover">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1">
+<span style="font-size: 12px; color: #5b6670">{{c.meta}}</span>
+<span style="font-size: 17px; font-weight: 700; color: #013366">{{c.t}}</span>
+<span style="font-size: 14px; line-height: 1.55">{{c.d}}</span>
+<span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 500; color: #013366; text-decoration: underline">{{c.cta}}</span>
+</div>
+</a>
+</template>
+</div>
+</section>
+
+<section class="wr" style="padding-top: 72px; padding-bottom: 72px">
+<h2 class="h2">Vanliga frågor och svar</h2>
+<p style="margin: 6px 0 28px; font-size: 15px; color: #5b6670">För styrelsen</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px 20px; align-items: start">
+<template data-sc-for list="{{faqs}}" as="f" hint-placeholder-count="6">
+<div style="background: #ffffff; border-radius: 8px; border: 1px solid #e3e7ec; overflow: hidden">
+<button class="faq" type="button" aria-expanded="{{f.open}}" onClick="{{f.toggle}}" style="width: 100%; min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border: 0; background: #ffffff; font-family: inherit; font-size: 16px; font-weight: 500; color: #013366; text-align: left; cursor: pointer"><span>{{f.q}}</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="{{f.chevron}}"><path d="m6 9 6 6 6-6"></path></svg></button>
+<template data-sc-if value="{{f.open}}" hint-placeholder-val="{{false}}"><p style="margin: 0; padding: 0 20px 18px; font-size: 15px; line-height: 1.6; color: #3a4651">{{f.a}}</p></template>
+</div>
+</template>
+</div>
+<a class="more" href="#" style="display: inline-block; margin-top: 24px">Gå till alla frågor och svar ↗</a>
+</section>
+
+<section class="wr" style="background: #f7f6f2; padding-top: 72px; padding-bottom: 80px">
+<h2 class="h2" style="margin-bottom: 24px">Kunskapsbank för styrelser</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<template data-sc-for list="{{kb}}" as="r" hint-placeholder-count="3">
+<a class="card" href="BrfKunskapsbank.html">
+<img src="{{r.img}}" alt="" style="display: block; width: 100%; height: 180px; object-fit: cover">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 17px; font-weight: 700; color: #013366; text-decoration: underline; text-underline-offset: 3px">{{r.title}}</span><span style="font-size: 14px; line-height: 1.55">{{r.text}}</span></div>
+</a>
+</template>
+</div>
+</section>
+
+<footer style="background: #013366; color: #ffffff; padding: 64px max(24px, calc(50% - 528px)) 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Om oss</h2>
+<a href="#">Om HSB</a><a href="#">Om HSB-föreningen</a><a href="#">Historien om HSB</a><a href="#">Bostadspolitik</a><a href="#">Finansiellt</a><a href="#">Hållbarhet</a><a href="#">Vi bygger och förvaltar</a><a href="#">HSB Living Lab</a><a href="#">Bostadsrättsfakta</a><a href="#">Press</a><a href="#">Jobba hos oss</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Vad vill du göra?</h2>
+<a href="BrfForvaltning.html">Fastighetsförvaltning</a><a href="MedlemBrf.html">Brf-medlemskap i HSB</a><a href="BrfStyrelsen.html">Utbildningar för styrelser</a><a href="BrfKunskapsbank.html">Kunskapsbank</a><a href="BrfForvaltning.html">Digitala tjänster</a><a href="#">Logga in</a><a href="#">Sök lokal</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Kontakta oss</h2>
+<a href="BrfStart.html">Vanliga frågor</a><a href="BrfRadgivning.html">Kontakta oss</a><a href="BrfForvaltning.html">Offertförfrågan</a><a href="#">Felanmälan</a><a href="#">Logga in</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+<h2 style="margin: 0 0 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Om webbplatsen</h2>
+<a href="#">Hantera dina cookies</a><a href="#">Om personuppgifter</a><a href="#">Tillgänglighetsredogörelse</a><a href="#">Tyck till</a>
+</div>
+</div>
+<div style="margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.3); display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; font-size: 14px">
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="assets/b06051dcc4ad91de0be1c4f34c4494b2.png" alt="HSB" style="display: block; width: 52px; height: 36px; background: #ffffff; border-radius: 4px; padding: 3px; object-fit: contain">
+<span>© 2026 HSB Riksförbund</span>
+</div>
+<div style="display: flex; gap: 20px"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+</div>
+</footer>
+
+</div>
+</template>
+<script id="dc-logic" type="text/plain">
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const qi = s.qi || 0;
+const openFaq = s.openFaq === undefined ? -1 : s.openFaq;
+const Q = [
+{ months: 'Jan – Mar', title: 'Bokslut och årsredovisning', text: 'Räkenskapsåret summeras. Styrelsen tar fram förvaltningsberättelse och årsredovisning som lämnas till revisorerna i god tid före stämman.', hsb: 'Ekonomisk förvaltare upprättar bokslut och utkast till årsredovisning.', todo: ['Gå igenom bokslutet med ekonomisk förvaltare', 'Skriv förvaltningsberättelsen', 'Lämna årsredovisningen till revisorerna', 'Kontakta valberedningen', 'Planera datum för föreningsstämman'] },
+{ months: 'Apr – Jun', title: 'Föreningsstämma och ny styrelse', text: 'Stämman hålls och en ny styrelse väljs. Efter stämman konstituerar sig styrelsen och fördelar rollerna.', hsb: 'HSB-ledamoten och mallar för kallelse, dagordning och protokoll.', todo: ['Skicka kallelse enligt stadgarna', 'Genomför föreningsstämman', 'Håll konstituerande möte', 'Anmäl ny styrelse till Bolagsverket', 'Introducera nya ledamöter'] },
+{ months: 'Jul – Sep', title: 'Fastighet och underhåll', text: 'En bra tid för fastighetsrond och för att se över underhållsplanen inför kommande budget.', hsb: 'Teknisk förvaltare hjälper till med besiktning och underhållsplan.', todo: ['Gör en fastighetsrond', 'Uppdatera underhållsplanen', 'Planera kommande upphandlingar', 'Se över avtal och försäkringar'] },
+{ months: 'Okt – Dec', title: 'Budget och avgifter', text: 'Budgeten för nästa år läggs och avgiftsnivån beslutas, utifrån underhållsplan och prognos.', hsb: 'Ekonomisk förvaltare tar fram budgetförslag och avgiftsanalys.', todo: ['Ta fram budget för nästa år', 'Besluta om årsavgifter', 'Informera medlemmarna om avgifterna', 'Planera vinterns skötsel'] }
+];
+const base = 'min-height: 72px; padding: 12px 16px; border-radius: 10px; font-family: inherit; text-align: left; cursor: pointer; ';
+const qTabs = Q.map((q, i) => ({ months: q.months, title: q.title, on: i === qi, style: base + (i === qi ? 'border: 1px solid #013366; background: #013366; color: #ffffff' : 'border: 1px solid #c9d3dd; background: #ffffff; color: #013366'), pick: () => this.setState({ qi: i }) }));
+const F = [
+{ q: 'Kan jag bli personligt ansvarig som ledamot?', a: '[SVAR]' },
+{ q: 'Vilka utbildningar ingår för medlemsföreningar?', a: '[SVAR]' },
+{ q: 'Hur ofta ska styrelsen träffas?', a: 'Det bestämmer styrelsen själv utifrån föreningens behov och stadgar.' },
+{ q: 'Hur får jag tillgång till Mitt uppdrag?', a: '[SVAR]' },
+{ q: 'Vad gör HSB-ledamoten?', a: 'HSB-ledamoten utses av HSB och bidrar med kunskap, erfarenhet och kontakt med HSB.' },
+{ q: 'Vad händer om styrelsen inte är fulltalig?', a: '[SVAR]' }
+];
+const faqs = F.map((f, i) => ({ q: f.q, a: f.a, open: i === openFaq, chevron: i === openFaq ? 'flex: 0 0 14px; transform: rotate(180deg)' : 'flex: 0 0 14px', toggle: () => this.setState({ openFaq: i === openFaq ? -1 : i }) }));
+return {
+resp: ['föreningens ekonomi är i ordning och bokföringen sköts', 'fastigheten underhålls och tas om hand', 'stämmans beslut genomförs', 'medlemmarna informeras och behandlas lika', 'stadgar och bostadsrättslagen följs', 'föreningen har rätt försäkringar och avtal'],
+roles: [
+{ t: 'Ordförande', d: 'Leder styrelsens arbete, kallar till möten och är föreningens ansikte utåt.' },
+{ t: 'Sekreterare', d: 'För protokoll och ansvarar för föreningens arkiv och skriftliga information.' },
+{ t: 'Kassör', d: 'Har koll på ekonomin tillsammans med föreningens ekonomiska förvaltare.' },
+{ t: 'Ledamot', d: 'Deltar i besluten och har ofta ansvar för ett område, till exempel fastighet eller trivsel.' },
+{ t: 'Suppleant', d: 'Ersätter ordinarie ledamot vid förhinder och deltar ofta på möten.' },
+{ t: 'HSB-ledamot', d: 'Utses av HSB och bidrar med kunskap, erfarenhet och stöd från HSB.' }
+],
+qTabs: qTabs, q: Q[qi],
+mu: [
+{ t: 'Föreningens dokument', d: 'Stadgar, protokoll, avtal och årsredovisningar.' },
+{ t: 'Ekonomi i realtid', d: 'Resultat, likviditet och fakturor att attestera.' },
+{ t: 'Årshjulet', d: 'Påminnelser och mallar för varje period.' },
+{ t: 'Mina utbildningar', d: 'Anmälningar, kursmaterial och intyg.' }
+],
+courses: [
+{ img: 'assets/48ed392e110aa437c82fa97db0548537.jpg', meta: 'Grundkurs · Digital eller på plats', t: 'Ny i styrelsen', d: 'Uppdraget, ansvaret och hur styrelsen fungerar – för dig som är ny.', cta: 'Läs mer →' },
+{ img: 'assets/5a96ad4b5631046ee96c445a6b83f803.jpg', meta: 'Fördjupning · Digital', t: 'Ekonomi för styrelsen', d: 'Läs årsredovisningen, förstå nyckeltalen och lägg en hållbar budget.', cta: 'Logga in för mer →' },
+{ img: 'assets/9ba22cd31c56e0eb974555d58a4c0e1c.jpg', meta: 'Fördjupning · På plats', t: 'Ordförandeskap', d: 'Leda möten, fördela arbetet och hantera svåra frågor i föreningen.', cta: 'Logga in för mer →' },
+{ img: 'assets/3dac95a6b7abcfb22a37a4cdc342e186.jpg', meta: 'Fördjupning · Digital', t: 'Fastighetsägarens ansvar', d: 'Lagkrav, besiktningar och underhåll – vad styrelsen måste ha koll på.', cta: 'Logga in för mer →' },
+{ img: 'assets/26c9eae35ce5475e0e71854fb3fd773a.jpg', meta: 'Fördjupning · Digital', t: 'Juridik i bostadsrättsföreningen', d: 'Stadgar, andrahandsuthyrning, störningar och medlemmarnas rättigheter.', cta: 'Logga in för mer →' },
+{ img: 'assets/77e2d8d8e3d87d3117204109abdf90a0.jpg', meta: 'Workshop · På plats', t: 'Föreningsstämman', d: 'Förberedelser, genomförande och protokoll – steg för steg.', cta: 'Logga in för mer →' }
+],
+faqs: faqs,
+kb: [
+{ img: 'assets/9ba22cd31c56e0eb974555d58a4c0e1c.jpg', title: 'Styrelsearbete i brf', text: 'Grunderna för dig som är ny i styrelsen.' },
+{ img: 'assets/77e2d8d8e3d87d3117204109abdf90a0.jpg', title: 'Föreningsstämman – steg för steg', text: 'Från kallelse till justerat protokoll.' },
+{ img: 'assets/48ed392e110aa437c82fa97db0548537.jpg', title: 'Så skriver ni ett bra protokoll', text: 'Tydliga beslut som går att följa upp.' }
+]
+};
+}
+}
+</script>
+<script src="morphdom.min.js"></script>
+<script src="dc-static.js"></script>
+</body>
+</html>

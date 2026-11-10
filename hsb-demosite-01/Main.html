@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSB Stockholm – startsida</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&amp;family=Ubuntu:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
+a{color:#1876d2}a:hover{color:#0f5aa6}
+.util a{color:#013366;text-decoration:none}.util a:hover{text-decoration:underline}
+.pill{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:20px;font-family:inherit;font-size:14px;font-weight:500;text-decoration:none;cursor:pointer;box-sizing:border-box;border:2px solid #013366}
+.pill.dark{background:#013366;color:#ffffff}.pill.dark:hover{background:#0b4a8a;color:#ffffff}
+.pill.light{background:#ffffff;color:#013366}.pill.light:hover{background:#eef4fb;color:#013366}
+.nl{font-family:'Oswald',sans-serif;font-weight:500;font-size:17px;letter-spacing:0.03em;text-transform:uppercase;color:#555555;text-decoration:none;background:none;border:0;padding:8px 0;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.nl:hover{color:#013366}
+.ddm a{display:block;padding:18px 28px;border-top:2px solid #ffffff;font-family:'Oswald',sans-serif;font-weight:500;font-size:19px;letter-spacing:0.03em;text-transform:uppercase;color:#555555;text-decoration:none}
+.ddm a:hover{background:#eeeeee;color:#013366}
+.mm a{display:block;padding:14px 0;border-bottom:1px solid #e3e3e3;font-family:'Oswald',sans-serif;font-weight:500;font-size:18px;text-transform:uppercase;color:#444444;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 32px;border-radius:20px;background:#1876d2;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500}
+.btn:hover{background:#0f5aa6;color:#ffffff}
+footer a{color:#ffffff;text-decoration:none}footer a:hover{text-decoration:underline;color:#ffffff}
+a:focus-visible,button:focus-visible{outline:2px solid #013366;outline-offset:2px}
+@media (max-width: 1000px){.desk{display:none !important}.util{display:none !important}}
+@media (max-width: 640px){.pill .lbl{display:none}.pill{padding:0 11px}}
+.pt-btn{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:6px;border:1px solid #013366;box-sizing:border-box;background:#ffffff;color:#013366;text-decoration:none;font-family:'Ubuntu',sans-serif;font-size:14px;font-weight:400;white-space:nowrap}
+.pt-btn:hover{background:#ebf4ff;color:#013366}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+
+<div style="background: #ffffff; font-family: 'Ubuntu', sans-serif; color: #333333; min-height: 100vh">
+<div role="region" aria-label="Ny webbplats" style="background: #ffffff; border-bottom: 1px solid #dfe3e8; padding: 8px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 24px; font-family: 'Ubuntu', sans-serif">
+<p style="margin: 0; font-size: 16px; color: #1f2933; text-align: center">Prova nya HSB.se - hjälp oss göra den bättre</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px"><a class="pt-btn" href="NyStart.html">Till demo</a></div>
+</div>
+
+
+<header style="background: #f7f7f7; position: relative; z-index: 10">
+<div class="wrap" style="display: flex; align-items: center; gap: 24px; padding-top: 12px; padding-bottom: 8px; flex-wrap: wrap">
+<a href="Main.html" aria-label="HSB Stockholm – startsida" style="flex: 0 0 auto"><img src="assets/b06051dcc4ad91de0be1c4f34c4494b2.png" alt="HSB – där möjligheterna bor" style="display: block; width: 112px; height: 78px; object-fit: contain; mix-blend-mode: multiply"></a>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; min-width: 0">
+<div class="util" style="font-size: 12px; color: #013366; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end"><a href="#">Begär offert</a><span aria-hidden="true">|</span><a href="#">Press</a><span aria-hidden="true">|</span><a href="#">Jobba hos oss</a><span aria-hidden="true">|</span><a href="#">Om HSB</a><span aria-hidden="true">|</span><a href="#">Aktuellt</a><span aria-hidden="true">|</span><a href="#">In English</a></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end">
+<a class="pill dark" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><span class="lbl">Sök</span></a>
+<a class="pill dark" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg><span class="lbl">Logga in</span></a>
+<a class="pill light" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg><span class="lbl">HSB Stockholm</span></a>
+</div>
+<nav aria-label="Huvudmeny" style="display: flex; align-items: center; gap: 36px; flex-wrap: wrap; justify-content: flex-end">
+<div class="desk" style="position: relative">
+<button class="nl" type="button" aria-expanded="{{dd}}" onClick="{{toggleDd}}">Sök bostad <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="{{ddChevron}}"><path d="m6 9 6 6 6-6"></path></svg></button>
+<template data-sc-if value="{{dd}}" hint-placeholder-val="{{false}}">
+<div class="ddm" style="position: absolute; left: -28px; top: 100%; width: 270px; background: #f7f7f7; box-shadow: 0 8px 20px rgba(0,0,0,0.12)">
+<a href="KopBostad.html">Köpa bostad</a><a href="HyrBostad.html">Hyra bostad</a><a href="HyrBostad.html">Hyra annat</a>
+</div>
+</template>
+</div>
+<a class="nl desk" href="Forvaltning.html">Fastighetsförvaltning</a>
+<a class="nl desk" href="OldBospar.html">Bospar</a>
+<a class="nl desk" href="BoIHSB.html">Bo i HSB</a>
+<a class="nl desk" href="OldMedlem.html">Medlem</a>
+<a class="nl desk" href="Kontakt.html">Kontakt &amp; felanmälan</a>
+<button class="nl" type="button" aria-label="Meny" aria-expanded="{{menu}}" onClick="{{toggleMenu}}"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+</nav>
+</div>
+</div>
+<template data-sc-if value="{{menu}}" hint-placeholder-val="{{false}}">
+<nav class="mm" aria-label="Meny" style="background: #ffffff; border-top: 1px solid #e3e3e3; box-shadow: 0 8px 20px rgba(0,0,0,0.12)">
+<div class="wrap" style="padding-top: 8px; padding-bottom: 16px">
+<a href="KopBostad.html">Köpa bostad</a><a href="HyrBostad.html">Hyra bostad</a><a href="Forvaltning.html">Fastighetsförvaltning</a><a href="OldBospar.html">Bospar</a><a href="BoIHSB.html">Bo i HSB</a><a href="OldMedlem.html">Medlem</a><a href="Kontakt.html">Kontakt &amp; felanmälan</a>
+</div>
+</nav>
+</template>
+</header>
+
+<div style="border-bottom: 1px solid #e3e3e3; padding: 12px 24px; text-align: center"><a href="#" style="color: #013366; text-decoration: none; font-size: 22px; font-weight: 500">Välkommen till HSB Stockholm! ›</a></div>
+
+<section style="position: relative; height: 383px; overflow: hidden; background: #c9a46b">
+<img src="assets/38e4fdcb7535271271ab5a727be5d17a.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center">
+<div style="position: absolute; left: max(16px, calc(50% - 712px)); top: 104px; width: min(680px, calc(100% - 32px)); background: #ffffff; padding: 28px 28px 26px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<h1 style="margin: 0; font-size: 26px; font-weight: 700; color: #013366">Tre tjänster i ett paket</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.6">Upptäck HSB Stockholms smarta paketlösning med tre tjänster i ett paket. För endast 8295 kr per månad ingår fastighetsförvaltare, ekonomisk förvaltning och fastighetsskötsel. Passar perfekt för mindre bostadsrättsföreningar.</p>
+<a class="btn" href="Forvaltning.html">Läs mer</a>
+</div>
+</section>
+
+<div class="wrap" style="padding-top: 28px; padding-bottom: 24px">
+<div style="background: #faf8f3; border: 1px solid #ece8de; padding: 18px 20px; font-size: 14px; line-height: 1.6">
+<strong style="display: block; font-weight: 500">Kallelse till distriktsstämmor</strong>
+Kallelserna till distriktsstämmorna, som hålls på Quality Hotel Globe den 14 november, har skickat ut via mejl. <a href="#">Anmälan kan även göras här</a>. Till distriktsstämman har en bostadsrättsförening rätt att sända ett ombud med rösträtt för varje 100 lägenheter, det vill säga att en förening med 101 lägenheter har rätt att sända två ombud.
+</div>
+</div>
+
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; padding-bottom: 72px">
+<div style="background: #cfe8f1; padding: 28px 28px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap">
+<svg width="150" height="140" viewBox="0 0 150 140" aria-hidden="true" style="flex: 0 0 auto"><circle cx="72" cy="78" r="58" fill="#e6f3f8"></circle><path d="M40 30 L72 22 L104 30 L104 118 L40 118 Z" fill="#eef8fc" stroke="#55707e" stroke-width="2.5"></path><path d="M72 22 L72 118" stroke="#55707e" stroke-width="2"></path><path d="M20 60 L54 52 L70 58 L70 128 L20 128 Z" fill="#eef8fc" stroke="#55707e" stroke-width="2.5"></path><g transform="rotate(-8 100 96)"><rect x="66" y="74" width="72" height="44" fill="#eef8fc" stroke="#55707e" stroke-width="2.5"></rect><text x="102" y="104" text-anchor="middle" font-family="Oswald, sans-serif" font-size="20" fill="#55707e">KÖPA</text></g></svg>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
+<h2 style="margin: 0; font-size: 28px; font-weight: 500; color: #111111">Köp bostad</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.6">Öppna dörren till ditt nya hem hos HSB. Från norr till söder erbjuder vi nybyggda bostadsrätter för livets alla faser.</p>
+<a class="btn" href="KopBostad.html" style="padding: 0 36px">Hitta bostäder till salu</a>
+</div>
+</div>
+<div style="background: #cfe8f1; padding: 28px 28px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap">
+<svg width="150" height="140" viewBox="0 0 150 140" aria-hidden="true" style="flex: 0 0 auto"><circle cx="72" cy="78" r="58" fill="#e6f3f8"></circle><path d="M40 30 L72 22 L104 30 L104 118 L40 118 Z" fill="#eef8fc" stroke="#55707e" stroke-width="2.5"></path><path d="M72 22 L72 118" stroke="#55707e" stroke-width="2"></path><path d="M20 60 L54 52 L70 58 L70 128 L20 128 Z" fill="#eef8fc" stroke="#55707e" stroke-width="2.5"></path><g transform="rotate(6 100 96)"><rect x="66" y="74" width="72" height="44" fill="#eef8fc" stroke="#55707e" stroke-width="2.5"></rect><text x="102" y="104" text-anchor="middle" font-family="Oswald, sans-serif" font-size="20" fill="#55707e">HYRA</text></g></svg>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
+<h2 style="margin: 0; font-size: 28px; font-weight: 500; color: #111111">Hyr bostad</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.6">Upptäck HSBs 27 000 hyresrätter – bra bostäder för dina behov över hela Sverige. Välkommen hem!</p>
+<a class="btn" href="HyrBostad.html" style="padding: 0 36px">Hitta lediga hyresrätter</a>
+</div>
+</div>
+</div>
+
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; padding-bottom: 64px">
+<template data-sc-for list="{{cards}}" as="c" hint-placeholder-count="8">
+<article style="background: #faf8f3; border: 1px solid #efebe2; display: flex; flex-direction: column">
+<img src="{{c.img}}" alt="" style="display: block; width: 100%; height: 190px; object-fit: cover">
+<div style="padding: 22px 18px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #333333">{{c.title}}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.6">{{c.text}}</p>
+<div style="margin-top: auto; padding-top: 20px; text-align: center"><a class="btn" href="{{c.href}}" style="padding: 0 48px">Läs mer</a></div>
+</div>
+</article>
+</template>
+</div>
+
+<section style="background: #f7f5ef; padding: 56px 0 48px">
+<div class="wrap">
+<h2 style="margin: 0 0 20px; font-size: 30px; font-weight: 500; color: #013366">Utbildningar för styrelseledamöter</h2>
+<div style="background: #ffffff">
+<template data-sc-for list="{{events}}" as="e" hint-placeholder-count="3">
+<div style="{{e.rowStyle}}">
+<div style="flex: 0 0 132px; border: 1px solid #e3e3e3; background: #ffffff; text-align: center; align-self: flex-start">
+<div style="background: #e5006a; color: #ffffff; font-size: 13px; padding: 4px 0">{{e.day}}</div>
+<div style="font-size: 24px; font-weight: 500; padding-top: 6px">{{e.num}}</div>
+<div style="font-size: 11px; padding-bottom: 8px">november 2026</div>
+</div>
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 3px; font-size: 14px; line-height: 1.55">
+<a href="#" style="font-size: 15px; font-weight: 500; color: #013366">{{e.title}}</a>
+<span style="font-size: 11px; font-weight: 500">{{e.time}}</span>
+<span>{{e.place}}</span>
+<span>{{e.text}}</span>
+</div>
+</div>
+</template>
+</div>
+<div style="text-align: center; padding-top: 24px"><a class="btn" href="#">Visa alla kalenderhändelser</a></div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top: 56px; padding-bottom: 72px">
+<h2 style="margin: 0 0 18px; font-size: 30px; font-weight: 500; color: #013366">Nyheter från HSB Stockholm</h2>
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); border: 1px solid #e6e6e6">
+<img src="assets/48ed392e110aa437c82fa97db0548537.jpg" alt="Händer som antecknar framför en bärbar dator" style="display: block; width: 100%; height: 100%; min-height: 240px; object-fit: cover">
+<div style="padding: 24px 26px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 700"><a href="#" style="color: #333333; text-decoration: none">Därför väljer allt fler styrelseledamöter att utbilda sig</a></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.65">Att vara förtroendevald är ett ansvarfullt och utvecklande uppdrag. Oavsett om du är nyvald eller har många år bakom dig i styrelserummet finns det alltid mer att lära. Lagar och regler förändras, liksom behoven i en bostadsrättsförening och fastighet. Genom utbildning får du…</p>
+<div style="margin-top: auto; display: flex; gap: 8px; flex-wrap: wrap">
+<span style="font-size: 11px; color: #1876d2; background: #f2f6fb; border-radius: 12px; padding: 5px 12px">Bostadsrättsförening</span>
+<span style="font-size: 11px; color: #1876d2; background: #f2f6fb; border-radius: 12px; padding: 5px 12px">Utbildningar &amp; evenemang</span>
+<span style="font-size: 11px; color: #1876d2; background: #f2f6fb; border-radius: 12px; padding: 5px 12px">Styrelsearbete</span>
+<span style="font-size: 11px; color: #1876d2; background: #f2f6fb; border-radius: 12px; padding: 5px 12px">Våra medlem</span>
+</div>
+</div>
+</article>
+<div style="text-align: center; padding: 22px 0 40px"><a class="btn" href="#">Visa alla lokala nyheter</a></div>
+
+<h2 style="margin: 0 0 18px; font-size: 30px; font-weight: 500; color: #013366">Fler nyheter från HSB</h2>
+<div>
+<template data-sc-for list="{{news}}" as="n" hint-placeholder-count="4">
+<article style="{{n.rowStyle}}">
+<img src="{{n.img}}" alt="" style="flex: 0 0 120px; width: 120px; height: 82px; object-fit: cover">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700"><a href="#" style="color: #333333; text-decoration: none">{{n.title}}</a></h3>
+<span style="font-size: 11px">{{n.date}}</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.6">{{n.text}}</p>
+</div>
+</article>
+</template>
+</div>
+<div style="text-align: center; padding-top: 22px"><a class="btn" href="#">Visa alla nyheter</a></div>
+</section>
+
+<footer style="background: #013366; color: #ffffff; padding: 48px 0 28px">
+<div class="wrap">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,0.7)">
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Vad vill du göra?</h2><a href="KopBostad.html">Sök bostad</a><a href="#">Sök brf</a><a href="OldMedlem.html">Bli medlem</a><a href="#">Börja bospara</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">För brf:er</h2><a href="Forvaltning.html">Köp fastighetsförvaltning</a><a href="#">HSB-ledamot</a><a href="#">Kunskapsbank</a><a href="#">Kurser för styrelseledamöter</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Om oss</h2><a href="#">Om HSB Stockholm</a><a href="#">Jobba hos oss</a><a href="#">Press</a><a href="#">Utmärkelser och priser</a><a href="#">Hållbarhet</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Vår webbplats</h2><a href="#">Vår personuppgiftspolicy</a><a href="#">Om personuppgifter i HSB</a><a href="#">Informationssäkerhet i HSB</a><a href="#">In English</a><a href="#">Tillgänglighetsredogörelse</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Mitt HSB</h2><a href="#">Logga in i Mitt HSB</a></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; padding: 32px 0; border-bottom: 1px solid rgba(255,255,255,0.7); font-size: 13px; line-height: 1.6">
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Frågor och svar</h2><a href="#">Sök svar på vanliga frågor</a></div>
+<div style="display: flex; flex-direction: column"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Kontakt</h2><a href="Kontakt.html">Kontakta oss</a><a href="Kontakt.html">Gör en felanmälan</a><a href="#">Offertförfrågan</a></div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Kund- och medlemsservice</h2>Telefon: 010-442 11 00<br>måndag-torsdag: 08:00-16:00<br>fredag: 08:00-15:30</div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Växel</h2>010-442 10 00<br>Vardagar: 08:00-16:30</div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Postadress</h2>HSB Stockholm<br>Box 1385<br>171 27 Solna</div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; padding-top: 18px">
+<div style="display: flex; gap: 10px">
+<a href="#" aria-label="Facebook" style="width: 32px; height: 32px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="#013366" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v9h4v-9h3l1-4h-4V8.8c0-.5.3-.8 1-.8Z"></path></svg></a>
+<a href="#" aria-label="YouTube" style="width: 32px; height: 32px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="#013366" aria-hidden="true"><path d="M22 8.2c-.2-1.5-1-2.5-2.5-2.7C17.2 5.2 12 5.2 12 5.2s-5.2 0-7.5.3C3 5.7 2.2 6.7 2 8.2 1.8 9.6 1.8 12 1.8 12s0 2.4.2 3.8c.2 1.5 1 2.5 2.5 2.7 2.3.3 7.5.3 7.5.3s5.2 0 7.5-.3c1.5-.2 2.3-1.2 2.5-2.7.2-1.4.2-3.8.2-3.8s0-2.4-.2-3.8ZM10 15V9l5.2 3L10 15Z"></path></svg></a>
+<a href="#" aria-label="Instagram" style="width: 32px; height: 32px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#013366" stroke-width="2.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></a>
+<a href="#" aria-label="LinkedIn" style="width: 32px; height: 32px; border-radius: 50%; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="#013366" aria-hidden="true"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm4 6h3.8v1.7c.5-1 1.9-2 3.9-2 4.1 0 4.3 2.7 4.3 6.2V21h-4v-5.4c0-1.5 0-3.3-2-3.3s-2.1 1.5-2.1 3.2V21H10z"></path></svg></a>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-size: 15px"><a href="#">Cookieinställningar</a><a href="#">Läs mer om cookies här</a></div>
+</div>
+<div style="text-align: center; padding-top: 16px; font-size: 15px"><a href="#">Till toppen av sidan</a></div>
+</div>
+</footer>
+
+</div>
+</template>
+<script id="dc-logic" type="text/plain">
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const dd = !!s.dd;
+const menu = !!s.menu;
+const cards = [
+{ img: 'assets/fd7ba8c7d3dd88411be991a420472940.jpg', title: 'Bli medlem', text: 'Om du vill bli en av våra 605 000 medlemmar, eller om du vill söka medlemskap för din bostadsrättsförening, har du hittat rätt.', href: 'MedlemPrivat.html' },
+{ img: 'assets/9dbfe990806314dbf53eb04f4a7902fb.jpg', title: 'Medlemserbjudanden', text: 'Som medlem i HSB har du rabatter på det mesta som rör boendet. Men också nöjen, hotellövernattningar och mycket mer. Ta del av dina erbjudanden på Mitt HSB.', href: 'MedlemPrivat.html' },
+{ img: 'assets/dfa1807f02a545e52d7663a66c99c478.jpg', title: 'Förtur till boende', text: 'HSBs bosparande är mer än ett vanligt sparande. Du kan få dubbla förturer – till både hyresrätter och nybyggda bostäder.', href: '#' },
+{ img: 'assets/0b28d18d31b554206bbfceae04fa892b.jpg', title: 'Offertförfrågan', text: 'Är din bostadsrättsförening intresserad av att få offert på våra förvaltningstjänster?', href: 'Kontakt.html' },
+{ img: 'assets/57a07a7e6e4ead1a48f220e39e1c0eff.jpg', title: 'Fastighetsförvaltning', text: 'En styrelsemedlem i en brf behöver inte ha koll på allt. Vi hjälper er med det ni behöver – även om ni inte bor i en HSB-förening.', href: 'Forvaltning.html' },
+{ img: 'assets/96e4c277c80794fa8017cc5d949785a2.jpg', title: 'Ekonomisk förvaltning', text: 'Bättre koll på ekonomin frigör tid för styrelsen, skapar trygghet för de boende och ökar värdet på fastigheten.', href: 'Forvaltning.html' },
+{ img: 'assets/cad7f393e9844a8c68d6f1affbd623ed.jpg', title: 'Lokaler att hyra', text: 'Söker du kontor eller förråd för din verksamhet? Se alla våra lediga lokaler i Stockholm.', href: 'HyrBostad.html' },
+{ img: 'assets/4f89f552fbdd581744fcf59276cc24c4.jpg', title: 'Tips för styrelsen', text: 'I kunskapsbanken hittar du mängder av artiklar och tips för dig som är styrelsemedlem.', href: 'MedlemBrf.html' }
+];
+const rowBase = 'display: flex; gap: 20px; flex-wrap: wrap; padding: 16px 18px; ';
+const events = [
+{ day: 'Måndag', num: '9', title: 'Nätverksträff för ordförande och vice ordförande i distrikt Nordost', time: '9 november 2026 18:00 - 19:30', place: 'Grindtorpssalen, Meteorvägen 14, Täby', text: 'Distrikt nordost bjuder in till nätverksträff för ordförande och vice ordförande i våra bostadsrättsföreningar. Vad kan vi lära av varandra? En informell träff för utbyte av erfarenheter. Trolige…' },
+{ day: 'Torsdag', num: '12', title: 'IMD - Från mätvärden till smartare fastighet', time: '12 november 2026 18:30 - 20:00', place: 'Kryptan, Kista kyrka, Kista torg 2, Kista', text: 'Hur kan en bostadsrättsförening använda mätning och fastighetsdata för att sänka kostnader, fördela dem mer rättvist och samtidigt få bättre kontroll över fastigheten? Under den här utbildninge…' },
+{ day: 'Tisdag', num: '17', title: 'Valberedningskurs', time: '17 november 2026 12:00 - 13:00', place: 'Digitalt via Teams', text: 'En välfungerande bostadsrättsförening behöver en stark och aktiv styrelse som har medlemmarnas förtroende. Valberedningen har det viktiga uppdraget att se vilka behov som finns och föreslå ledamöte…' }
+].map((e, i) => ({ ...e, rowStyle: rowBase + (i % 2 ? 'background: #f7f7f7' : 'background: #ffffff') }));
+const news = [
+{ img: 'assets/76730e62f28c3bf39e0debc88b170796.jpg', title: 'Rapport: Boendekostnaderna på dramatiskt höga nivåer', date: '21 oktober 2026', text: '43,3 procent. Så mycket har kostnaderna för fjärrvärme, el, avfall och vatten ökat på fem år. Och priskurvorna fortsatte uppåt under 2026, visar Nils Holgerssongruppens slutrapport.' },
+{ img: 'assets/b3b3acc311f3df838fa2b6ecc7e59fc3.jpg', title: 'Juristen: Så påverkas brf:er av nya trygghetsförslagen', date: '14 oktober 2026', text: 'Enligt förslag från en statlig utredning ska det bli lättare för brf:er att neka medlemskap och att vräka medlemmar med kriminella kopplingar. Ändringarna föreslås börja gälla den 1 januari 2027. Maria Mati, bolags- och fastighetsjurist på HSB Riksförbund, går igenom vad de innebär.' },
+{ img: 'assets/2061f64a90b3812f9ced050537407e76.jpg', title: 'Ny rapport: Så kan byggandet upprätthållas – även under lågkonjunktur', date: '24 september 2026', text: 'Trots stora bostadsbehov har byggandet återigen fallit kraftigt av en lågkonjunktur. En viktig förklaring är hur den ekonomiska risken fördelas. För att upprätthålla bostadsbyggandet vid framtida konjunkturnedgångar bör stat, kommuner och andra finansiärer bära en större del av risken. Det visar en ny rapport från HSB, framtagen av Evidens.' },
+{ img: 'assets/1506acd8a59968dfc5189804f63d7aac.jpg', title: 'Unga rankar HSB som attraktiv arbetsgivare', date: '22 september 2026', text: 'HSB rankas återigen som en av landets 100 mest attraktiva arbetsgivare bland unga. Det visar Academic Works årliga undersökning YPAI som genomförs bland akademiker i början av karriären.' }
+].map((n, i) => ({ ...n, rowStyle: 'display: flex; gap: 18px; flex-wrap: wrap; padding: 18px; ' + (i % 2 ? 'background: #ffffff' : 'background: #f7f7f7') }));
+return {
+dd: dd, menu: menu,
+ddChevron: dd ? 'transform: rotate(180deg)' : '',
+toggleDd: () => this.setState({ dd: !dd }),
+toggleMenu: () => this.setState({ menu: !menu }),
+cards: cards, events: events, news: news
+};
+}
+}
+</script>
+<script src="morphdom.min.js"></script>
+<script src="dc-static.js"></script>
+</body>
+</html>
