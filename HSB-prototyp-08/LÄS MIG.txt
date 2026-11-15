@@ -1,0 +1,18 @@
+HSB prototyp – extern version
+
+Så publicerar du:
+1. Packa upp zip-filen.
+2. Ladda upp HELA mappen (alla filer och undermappar) till valfri statisk webbhosting,
+   t.ex. Netlify Drop, Vercel, GitHub Pages, Azure Static Web Apps eller en vanlig webbserver.
+3. Öppna adressen till mappen – index.html skickar vidare till startsidan.
+
+Sidor:
+- HSB Webb.dc.html      Publika webben (Privat + Brf och fastighetsägare)
+- HSB Inloggad.dc.html  Inloggade vyn (Vägen in, Mitt Uppdrag)
+Direktlänkar fungerar med #, t.ex. HSB Webb.dc.html#start eller #kunskap.
+
+Obs:
+- Prototypen måste köras via en webbserver (http/https). Att dubbelklicka på filerna lokalt fungerar inte i alla webbläsare.
+- Prototypen hämtar React från ett CDN och behöver därför internetuppkoppling.
+- Typsnittet Britti Sans är licensierat – kontrollera licensen innan prototypen delas publikt.
+- Inloggning är simulerad och sparas i webbläsarens localStorage.
