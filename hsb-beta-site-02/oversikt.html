@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSB demo-site – prototyp</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;font-family:'Ubuntu',system-ui,sans-serif;color:#1f2933;background:#f5f7fa}
+header{background:#013366;color:#ffffff;padding:40px 24px 36px}
+.wrap{max-width:1100px;margin:0 auto}
+header img{display:block;width:86px;height:60px;background:#ffffff;border-radius:8px;padding:6px;margin-bottom:20px}
+h1{margin:0;font-size:36px}
+header p{margin:10px 0 0;font-size:17px;line-height:1.6;color:#dbe6f2;max-width:680px}
+main{padding:36px 24px 64px}
+section{margin-bottom:40px}
+h2{margin:0 0 6px;font-size:24px;color:#013366}
+section>p{margin:0 0 16px;color:#3a4651;font-size:15px}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+a.card{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:14px 18px;box-sizing:border-box;background:#ffffff;border:1px solid #dfe3e8;border-radius:10px;color:#013366;text-decoration:none;font-weight:500}
+a.card:hover{border-color:#013366;background:#ebf4ff}
+a.card:focus-visible{outline:2px solid #013366;outline-offset:2px}
+a.card span{font-size:13px;font-weight:400;color:#5b6670}
+footer{padding:0 24px 40px;font-size:13px;color:#5b6670}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<img src="bilder/b06051dcc4ad91de0be1c4f34c4494b2.png" alt="HSB – där möjligheterna bor">
+<h1>HSB demo-site – prototyp</h1>
+<p>Klickbar prototyp av nuvarande hsb.se och nya hsb.se (beta). Börja på en startsida, eller hoppa direkt till en sida nedan.</p>
+</div></header>
+<main><div class="wrap">
+
+<section aria-labelledby="g1">
+<h2 id="g1">Nuvarande hsb.se</h2>
+<p>Dagens webbplats med bannern "Prova nya HSB.se".</p>
+<ul>
+<li><a class="card" href="index.html">Startsida <span>Börja här</span></a></li>
+<li><a class="card" href="sok-bostad.html">Sök bostad</a></li>
+<li><a class="card" href="kopa-bostad.html">Köpa bostad</a></li>
+<li><a class="card" href="hyr-bostad.html">Hyr bostad</a></li>
+<li><a class="card" href="bo-i-hsb.html">Bo i HSB</a></li>
+<li><a class="card" href="kontakt.html">Kontakt och felanmälan</a></li>
+<li><a class="card" href="fastighetsforvaltning.html">Fastighetsförvaltning</a></li>
+<li><a class="card" href="bospar.html">Bospar</a></li>
+<li><a class="card" href="medlem.html">Medlem</a></li>
+</ul>
+</section>
+
+<section aria-labelledby="g2">
+<h2 id="g2">Nya hsb.se – Privat</h2>
+<p>Betan, för privatpersoner.</p>
+<ul>
+<li><a class="card" href="ny-startsida.html">Startsida <span>Börja här</span></a></li>
+<li><a class="card" href="ny-sok-bostad.html">Sök bostad</a></li>
+<li><a class="card" href="ny-medlem.html">Medlem</a></li>
+<li><a class="card" href="ny-bospara.html">Bospara</a></li>
+<li><a class="card" href="ny-bo-i-hsb.html">Bo i HSB</a></li>
+<li><a class="card" href="ny-kunskapsbank.html">Kunskapsbank</a></li>
+</ul>
+</section>
+
+<section aria-labelledby="g3">
+<h2 id="g3">Nya hsb.se – Brf och fastighetsägare</h2>
+<p>Betan, för bostadsrättsföreningar och fastighetsägare.</p>
+<ul>
+<li><a class="card" href="ny-brf-start.html">Start <span>Börja här</span></a></li>
+<li><a class="card" href="ny-brf-fastighetsforvaltning.html">Fastighetsförvaltning</a></li>
+<li><a class="card" href="ny-brf-medlem.html">Brf-medlem</a></li>
+<li><a class="card" href="ny-brf-radgivning.html">Rådgivning</a></li>
+<li><a class="card" href="ny-brf-styrelsen.html">För styrelsen</a></li>
+<li><a class="card" href="ny-brf-kunskapsbank.html">Kunskapsbanken</a></li>
+</ul>
+</section>
+
+</div></main>
+<footer><div class="wrap">Prototyp för intern användning. Innehåll och bilder är exempel och platshållare.</div></footer>
+</body>
+</html>

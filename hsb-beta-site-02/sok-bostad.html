@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sök bostad – Köpa bostad</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&amp;family=Ubuntu:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
+a{color:#1876d2}a:hover{color:#0f5aa6}
+.util a{color:#013366;text-decoration:none}.util a:hover{text-decoration:underline}
+.pill{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:20px;font-family:inherit;font-size:14px;font-weight:500;text-decoration:none;cursor:pointer;box-sizing:border-box;border:2px solid #013366}
+.pill.dark{background:#013366;color:#ffffff}.pill.dark:hover{background:#0b4a8a;color:#ffffff}
+.pill.light{background:#ffffff;color:#013366}.pill.light:hover{background:#eef4fb;color:#013366}
+.nl{font-family:'Oswald',sans-serif;font-weight:500;font-size:17px;letter-spacing:0.03em;text-transform:uppercase;color:#555555;text-decoration:none;background:none;border:0;padding:8px 0;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.nl:hover{color:#013366}
+.ddm a{display:block;padding:18px 28px;border-top:2px solid #ffffff;font-family:'Oswald',sans-serif;font-weight:500;font-size:19px;letter-spacing:0.03em;text-transform:uppercase;color:#555555;text-decoration:none}
+.ddm a:hover{background:#eeeeee;color:#013366}
+.mm a{display:block;padding:14px 0;border-bottom:1px solid #e3e3e3;font-family:'Oswald',sans-serif;font-weight:500;font-size:18px;text-transform:uppercase;color:#444444;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 48px;border-radius:21px;background:#1876d2;color:#ffffff;text-decoration:none;font-size:16px;font-weight:500;border:0;font-family:inherit;cursor:pointer}
+.btn:hover{background:#0f5aa6;color:#ffffff}
+.tab{display:flex;align-items:center;justify-content:center;min-width:178px;height:44px;padding:0 20px;box-sizing:border-box;font-size:18px;font-weight:700;color:#ffffff;text-decoration:none;background:#2f2f33;border:1px solid rgba(255,255,255,0.7);border-bottom:0}
+.tab:hover{color:#ffffff;background:#45454b}
+.hero input,.hero select{font-family:inherit}
+.flt label.cb{display:inline-flex;align-items:center;gap:8px;min-height:32px;font-size:15px;cursor:pointer}
+.flt input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#1876d2}
+.flt select{width:100%;height:40px;padding:0 10px;border:1px solid #c9ced6;border-radius:5px;background:#ffffff;color:#333333;font-size:15px}
+.reset{background:none;border:0;padding:0;color:#ffffff;font-family:inherit;font-size:15px;text-decoration:underline;cursor:pointer}
+.card-btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 28px;border-radius:20px;background:#1876d2;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500}
+.card-btn:hover{background:#0f5aa6;color:#ffffff}
+.card-title{color:#333333;text-decoration:none}.card-title:hover{color:#013366;text-decoration:underline}
+footer a{color:#ffffff;text-decoration:none}footer a:hover{text-decoration:underline;color:#ffffff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #8cc4ff;outline-offset:2px}
+@media (max-width: 1000px){.desk{display:none !important}.util{display:none !important}}
+@media (max-width: 640px){.pill .lbl{display:none}.pill{padding:0 11px}.tab{min-width:0;flex:1 1 0;font-size:15px;padding:0 8px}}
+.pt-btn{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:6px;border:1px solid #013366;box-sizing:border-box;background:#ffffff;color:#013366;text-decoration:none;font-family:'Ubuntu',sans-serif;font-size:14px;font-weight:400;white-space:nowrap}
+.pt-btn:hover{background:#ebf4ff;color:#013366}
+</style>
+<script src="dc-lite.js" defer></script>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-template">
+
+<div style="background: #ffffff; font-family: 'Ubuntu', sans-serif; color: #333333; min-height: 100vh">
+<div role="region" aria-label="Ny webbplats" style="background: #ffffff; border-bottom: 1px solid #dfe3e8; padding: 8px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 24px; font-family: 'Ubuntu', sans-serif">
+<p style="margin: 0; font-size: 16px; color: #1f2933; text-align: center">Prova nya HSB.se - hjälp oss göra den bättre</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px"><a class="pt-btn" href="ny-sok-bostad.html">Till beta</a></div>
+</div>
+
+<header style="background: #f7f7f7; position: relative; z-index: 10">
+<div class="wrap" style="display: flex; align-items: center; gap: 24px; padding-top: 12px; padding-bottom: 8px; flex-wrap: wrap">
+<a href="index.html" aria-label="HSB Stockholm – startsida" style="flex: 0 0 auto"><img src="bilder/b06051dcc4ad91de0be1c4f34c4494b2.png" alt="HSB – där möjligheterna bor" style="display: block; width: 112px; height: 78px; object-fit: contain; mix-blend-mode: multiply"></a>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; min-width: 0">
+<div class="util" style="font-size: 12px; color: #013366; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end"><a href="#">Begär offert</a><span aria-hidden="true">|</span><a href="#">Press</a><span aria-hidden="true">|</span><a href="#">Jobba hos oss</a><span aria-hidden="true">|</span><a href="#">Om HSB</a><span aria-hidden="true">|</span><a href="#">Aktuellt</a><span aria-hidden="true">|</span><a href="#">In English</a></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end">
+<a class="pill dark" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><span class="lbl">Sök</span></a>
+<a class="pill dark" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg><span class="lbl">Logga in</span></a>
+<a class="pill light" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg><span class="lbl">HSB Stockholm</span></a>
+</div>
+<nav aria-label="Huvudmeny" style="display: flex; align-items: center; gap: 36px; flex-wrap: wrap; justify-content: flex-end">
+<div class="desk" style="position: relative">
+<button class="nl" type="button" aria-expanded="{{dd}}" onClick="{{toggleDd}}" style="color: #013366">Sök bostad <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="{{ddChevron}}"><path d="m6 9 6 6 6-6"></path></svg></button>
+<sc-if value="{{dd}}" hint-placeholder-val="{{false}}">
+<div class="ddm" style="position: absolute; left: -28px; top: 100%; width: 270px; background: #f7f7f7; box-shadow: 0 8px 20px rgba(0,0,0,0.12)">
+<a href="kopa-bostad.html">Köpa bostad</a><a href="hyr-bostad.html">Hyra bostad</a><a href="hyr-bostad.html">Hyra annat</a>
+</div>
+</sc-if>
+</div>
+<a class="nl desk" href="fastighetsforvaltning.html">Fastighetsförvaltning</a>
+<a class="nl desk" href="bospar.html">Bospar</a>
+<a class="nl desk" href="bo-i-hsb.html">Bo i HSB</a>
+<a class="nl desk" href="medlem.html">Medlem</a>
+<a class="nl desk" href="kontakt.html">Kontakt &amp; felanmälan</a>
+<button class="nl" type="button" aria-label="Meny" aria-expanded="{{menu}}" onClick="{{toggleMenu}}"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+</nav>
+</div>
+</div>
+<sc-if value="{{menu}}" hint-placeholder-val="{{false}}">
+<nav class="mm" aria-label="Meny" style="background: #ffffff; border-top: 1px solid #e3e3e3; box-shadow: 0 8px 20px rgba(0,0,0,0.12)">
+<div class="wrap" style="padding-top: 8px; padding-bottom: 16px">
+<a href="kopa-bostad.html">Köpa bostad</a><a href="hyr-bostad.html">Hyra bostad</a><a href="fastighetsforvaltning.html">Fastighetsförvaltning</a><a href="bospar.html">Bospar</a><a href="bo-i-hsb.html">Bo i HSB</a><a href="medlem.html">Medlem</a><a href="kontakt.html">Kontakt &amp; felanmälan</a>
+</div>
+</nav>
+</sc-if>
+</header>
+
+<nav aria-label="Brödsmulor" style="border-bottom: 1px solid #e3e3e3">
+<div class="wrap" style="display: flex; gap: 10px; padding-top: 12px; padding-bottom: 12px; font-size: 14px; color: #777777; flex-wrap: wrap">
+<a href="index.html" style="color: #888888; text-decoration: none">Hem</a><span aria-hidden="true">›</span><span aria-current="page" style="color: #333333">Sök Bostad</span>
+</div>
+</nav>
+
+<div class="hero" style="position: relative; background: #3a4558; color: #ffffff; padding: 56px 0 48px; overflow: hidden">
+<img src="bilder/26c9eae35ce5475e0e71854fb3fd773a.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div class="wrap" style="position: relative; display: flex; flex-direction: column">
+<div role="tablist" aria-label="Typ av sökning" style="display: flex; gap: 2px">
+<a class="tab" role="tab" aria-selected="true" href="kopa-bostad.html" style="background: transparent; text-decoration: underline; text-underline-offset: 4px">Köpa bostad</a>
+<a class="tab" role="tab" aria-selected="false" href="hyr-bostad.html">Hyra bostad</a>
+<a class="tab" role="tab" aria-selected="false" href="hyr-bostad.html">Hyra annat</a>
+</div>
+<section aria-labelledby="sok-rubrik" style="border: 1px solid rgba(255,255,255,0.7); padding: 36px 24px 40px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; background: rgba(40,48,66,0.35)">
+<h1 id="sok-rubrik" style="margin: 0; font-size: 30px; font-weight: 500">Sök nyproducerade bostäder i hela landet</h1>
+<label style="position: relative; display: block; width: 100%; max-width: 518px">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Sök geografiskt</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6b7280" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="position: absolute; left: 14px; top: 14px"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+<input type="search" placeholder="Sök geografiskt – län, kommun eller område" style="width: 100%; height: 44px; box-sizing: border-box; padding: 0 14px 0 38px; border: 1px solid #c9ced6; border-radius: 5px; font-size: 16px; color: #333333; background: #ffffff">
+</label>
+<div style="display: flex; align-items: center; gap: 10px; width: 100%; max-width: 518px; font-size: 15px">
+<span aria-hidden="true" style="flex: 1 1 0; height: 1px; background: rgba(255,255,255,0.8)"></span>
+<button type="button" aria-expanded="{{flt}}" onClick="{{toggleFlt}}" style="background: none; border: 0; color: #ffffff; font-family: inherit; font-size: 15px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer">{{fltLabel}} <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" style="{{fltChevron}}"><path d="m6 9 6 6 6-6"></path></svg></button>
+<span aria-hidden="true" style="flex: 1 1 0; height: 1px; background: rgba(255,255,255,0.8)"></span>
+</div>
+
+<sc-if value="{{flt}}" hint-placeholder-val="{{false}}">
+<div class="flt" style="width: 100%; max-width: 900px; display: flex; flex-direction: column; gap: 22px; text-align: left">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">Antal rum<select><option>Alla</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">Boarea (kvm)<select><option>Alla</option><option>Minst 30</option><option>Minst 50</option><option>Minst 70</option><option>Minst 100</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">Högsta månadsavgift<select><option>Ingen gräns</option><option>3 000 kr</option><option>4 000 kr</option><option>5 000 kr</option><option>6 000 kr</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">Högsta pris<select><option>Ingen gräns</option><option>2 000 000 kr</option><option>3 000 000 kr</option><option>4 000 000 kr</option><option>5 000 000 kr</option></select></label>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px 14px">
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px"><legend style="padding: 0 0 6px; font-size: 15px; font-weight: 700">Boendeform</legend><label class="cb"><input type="checkbox">Lägenhet</label><label class="cb"><input type="checkbox">Villa</label><label class="cb"><input type="checkbox">Radhus</label></fieldset>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px"><legend style="padding: 0 0 6px; font-size: 15px; font-weight: 700">Läge</legend><label class="cb"><input type="checkbox">Naturnära</label><label class="cb"><input type="checkbox">Vattennära</label><label class="cb"><input type="checkbox">Centralt</label></fieldset>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px"><legend style="padding: 0 0 6px; font-size: 15px; font-weight: 700">Visa bostäder med</legend><label class="cb"><input type="checkbox">Balkong</label><label class="cb"><input type="checkbox">Uteplats</label><label class="cb"><input type="checkbox">Terass</label><label class="cb"><input type="checkbox">Garage</label><label class="cb"><input type="checkbox">Elladdstolpar</label><label class="cb"><input type="checkbox">Bilpool</label></fieldset>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px"><legend style="padding: 0 0 6px; font-size: 15px; font-weight: 700">Visa bostäder som är:</legend><label class="cb"><input type="checkbox">Inflyttningsklara</label><label class="cb"><input type="checkbox" checked>Till salu</label><label class="cb"><input type="checkbox" checked>Kommande</label><label class="cb"><input type="checkbox">Slutsålda</label></fieldset>
+</div>
+<div><button class="reset" type="button">Återställ sökfilter</button></div>
+</div>
+</sc-if>
+
+<button class="btn" type="button" style="min-width: 198px">Visa bostäder</button>
+</section>
+</div>
+</div>
+
+<section class="wrap" aria-labelledby="res-rubrik" style="padding-top: 40px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<h2 id="res-rubrik" style="margin: 0; font-size: 28px; font-weight: 500; color: #013366">{{resTitle}}</h2>
+<div role="group" aria-label="Visa som" style="display: inline-flex; border: 2px solid #1876d2; border-radius: 22px; overflow: hidden">
+<button type="button" aria-pressed="{{isProj}}" onClick="{{showProj}}" style="{{projStyle}}">Visa projekt</button>
+<button type="button" aria-pressed="{{isHome}}" onClick="{{showHome}}" style="{{homeStyle}}">Visa bostäder</button>
+</div>
+</div>
+
+<sc-if value="{{isProj}}" hint-placeholder-val="{{true}}">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<sc-for list="{{projects}}" as="p" hint-placeholder-count="9">
+<article style="background: #faf8f3; border: 1px solid #efebe2; display: flex; flex-direction: column">
+<div style="position: relative">
+<img src="{{p.img}}" alt="" style="display: block; width: 100%; height: 210px; object-fit: cover">
+<span style="{{p.badgeStyle}}">{{p.status}}</span>
+</div>
+<div style="padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1">
+<h3 style="margin: 0; font-size: 20px; font-weight: 700"><a class="card-title" href="#">{{p.name}}</a></h3>
+<span style="font-size: 14px; color: #555555">{{p.place}}</span>
+<span style="font-size: 14px; color: #333333">{{p.meta}}</span>
+<div style="margin-top: auto; padding-top: 18px"><a class="card-btn" href="#">Visa projektet</a></div>
+</div>
+</article>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{isHome}}" hint-placeholder-val="{{false}}">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<sc-for list="{{homes}}" as="h" hint-placeholder-count="6">
+<article style="background: #faf8f3; border: 1px solid #efebe2; display: flex; flex-direction: column">
+<div style="position: relative">
+<img src="{{h.img}}" alt="" style="display: block; width: 100%; height: 190px; object-fit: cover">
+<span style="position: absolute; left: 12px; top: 12px; background: #1876d2; color: #ffffff; font-size: 13px; font-weight: 500; padding: 5px 12px; border-radius: 3px">Till salu</span>
+</div>
+<div style="padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 5px; flex-grow: 1">
+<span style="font-size: 13px; color: #555555">{{h.project}} · Visning: {{h.visning}}</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 700"><a class="card-title" href="#">{{h.title}}</a></h3>
+<span style="font-size: 14px; color: #555555">{{h.place}}</span>
+<span style="font-size: 14px">{{h.meta}}</span>
+<span style="font-size: 15px; font-weight: 700; padding-top: 6px">Pris: {{h.price}}</span>
+<span style="font-size: 14px">Inflytt: {{h.inflytt}}</span>
+<div style="margin-top: auto; padding-top: 18px"><a class="card-btn" href="#">Visa bostaden</a></div>
+</div>
+</article>
+</sc-for>
+</div>
+</sc-if>
+
+<div style="background: #f7f5ef; padding: 28px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; margin-top: 24px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 500; color: #013366">Köp bostad – så här gör du</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6">Hos HSB köper du till exempel alltid till fast pris. Läs mer om vad du kan förvänta dig av oss här!</p>
+</div>
+<a class="btn" href="#" style="padding: 0 36px">Läs mer</a>
+</div>
+</section>
+
+<footer style="background: #013366; color: #ffffff; padding: 48px 0 28px">
+<div class="wrap">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,0.7)">
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Vad vill du göra?</h2><a href="sok-bostad.html">Sök bostad</a><a href="#">Sök brf</a><a href="medlem.html">Bli medlem</a><a href="#">Börja bospara</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">För brf:er</h2><a href="fastighetsforvaltning.html">Köp fastighetsförvaltning</a><a href="#">HSB-ledamot</a><a href="#">Kunskapsbank</a><a href="#">Kurser för styrelseledamöter</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Om oss</h2><a href="#">Om HSB Stockholm</a><a href="#">Jobba hos oss</a><a href="#">Press</a><a href="#">Utmärkelser och priser</a><a href="#">Hållbarhet</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Vår webbplats</h2><a href="#">Vår personuppgiftspolicy</a><a href="#">Om personuppgifter i HSB</a><a href="#">Informationssäkerhet i HSB</a><a href="#">In English</a><a href="#">Tillgänglighetsredogörelse</a></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Mitt HSB</h2><a href="#">Logga in i Mitt HSB</a></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; padding: 32px 0; border-bottom: 1px solid rgba(255,255,255,0.7); font-size: 13px; line-height: 1.6">
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Frågor och svar</h2><a href="#">Sök svar på vanliga frågor</a></div>
+<div style="display: flex; flex-direction: column"><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Kontakt</h2><a href="kontakt.html">Kontakta oss</a><a href="kontakt.html">Gör en felanmälan</a><a href="#">Offertförfrågan</a></div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Kund- och medlemsservice</h2>Telefon: 010-442 11 00<br>måndag-torsdag: 08:00-16:00<br>fredag: 08:00-15:30</div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Växel</h2>010-442 10 00<br>Vardagar: 08:00-16:30</div>
+<div><h2 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">Postadress</h2>HSB Stockholm<br>Box 1385<br>171 27 Solna</div>
+</div>
+<div style="text-align: center; padding-top: 16px; font-size: 15px"><a href="#">Till toppen av sidan</a></div>
+</div>
+</footer>
+
+</div>
+</template>
+<script type="text/x-dc" id="dc-logic" data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const dd = !!s.dd;
+const menu = !!s.menu;
+const flt = !!s.flt;
+const view = s.view || 'proj';
+const isProj = view === 'proj';
+const tgl = 'height: 40px; padding: 0 22px; border: 0; font-family: inherit; font-size: 15px; font-weight: 500; cursor: pointer; ';
+const on = tgl + 'background: #1876d2; color: #ffffff';
+const off = tgl + 'background: #ffffff; color: #1876d2';
+const badge = { 'Till salu': '#1876d2', 'Kommande': '#5f7d8b', 'Inflyttningsklart': '#2e7d4f' };
+const P = [
+['Diktafonen', 'Telefonplan, Stockholm', 'Till salu', 'Visning: 6 oktober 2026', 'bilder/d3d51e80b683375473347bebcca318ff.jpg'],
+['Näsby Dunge', 'Roslags-Näsby, Täby', 'Till salu', 'Visning: 4 oktober 2026', 'bilder/c81b2065aa1761e4ef1a9f59aa8d954d.jpg'],
+['Pampas – Ekelund', 'Solna', 'Kommande', 'Nytt bostadsområde vid Pampas Marina', 'bilder/38e4fdcb7535271271ab5a727be5d17a.jpg'],
+['Ultuna Ängar', 'Ultuna, Uppsala', 'Till salu', '1 - 5 rok | 36 - 100 kvm', 'bilder/c4eb9fa7026c533ff1ec70aa96a3e8d4.jpg'],
+['Luthagen Strand 2', 'Luthagen, Uppsala', 'Till salu', 'Inflytt: Okt - dec 2026', 'bilder/271e72a901b48e7a698ceb8eeaf16deb.jpg'],
+['Fotografen', 'Hovås, Göteborg', 'Inflyttningsklart', '3 lediga bostäder', 'bilder/cc063dab0442e5be1d64b389a67ab249.jpg'],
+['Hackspett', 'Kålltorp, Göteborg', 'Kommande', 'Planerad säljstart januari 2027', 'bilder/2061f64a90b3812f9ced050537407e76.jpg'],
+['Krita', 'Limhamn, Malmö', 'Till salu', 'Visning: 27 september 2026', 'bilder/9ba22cd31c56e0eb974555d58a4c0e1c.jpg'],
+['Meteorologen', 'Arenastaden, Lund', 'Till salu', 'Inflytt: jan-mar 2028', 'bilder/3abbac88acc7f167d715850b76e8dda8.jpg']
+];
+const projects = P.map(p => ({ name: p[0], place: p[1], status: p[2], meta: p[3], img: p[4],
+badgeStyle: 'position: absolute; left: 12px; top: 12px; color: #ffffff; font-size: 13px; font-weight: 500; padding: 5px 12px; border-radius: 3px; background: ' + badge[p[2]] }));
+const H = [
+['Diktafonen, 1 rok, 30 kvm', 'Diktafonen', 'Telefonplan, Stockholm', 'Vån 3 | 30 kvm | Lgh nr 039', '2 415 000 kr', 'December 2027 - Februari 2028', '6 oktober 2026', 'bilder/d3d51e80b683375473347bebcca318ff.jpg'],
+['Diktafonen, 2 rok, 44 kvm', 'Diktafonen', 'Telefonplan, Stockholm', 'Vån 2 | 44 kvm | Lgh nr 089', '3 325 000 kr', 'November 2027 - Januari 2028', '6 oktober 2026', 'bilder/d3d51e80b683375473347bebcca318ff.jpg'],
+['Näsby Dunge, 2 rok, 61,5 kvm', 'Näsby Dunge', 'Roslags-Näsby, Täby', 'Vån 1 | 61,5 kvm | Lgh nr 13', '3 045 000 kr', 'September 2028 - November 2028', '4 oktober 2026', 'bilder/c81b2065aa1761e4ef1a9f59aa8d954d.jpg'],
+['Krita, 2 rok, 44 kvm', 'Krita', 'Limhamn, Malmö', 'Vån 4 | 44 kvm | Lgh nr 086', '2 195 000 kr', 'Juli - september 2028', '27 september 2026', 'bilder/9ba22cd31c56e0eb974555d58a4c0e1c.jpg'],
+['Krita, 3 rok, 66,5 kvm', 'Krita', 'Limhamn, Malmö', 'Vån 2 | 66,5 kvm | Lgh nr 096', '3 095 000 kr', 'Juli - september 2028', '27 september 2026', 'bilder/9ba22cd31c56e0eb974555d58a4c0e1c.jpg'],
+['Meteorologen, 2 rok, 44 kvm', 'Meteorologen', 'Klostergården, Lund', 'Vån 1 | 44 kvm | Lgh nr 83', '2 450 000 kr', 'jan-mar 2028', '16 september 2026', 'bilder/3abbac88acc7f167d715850b76e8dda8.jpg']
+];
+const homes = H.map(h => ({ title: h[0], project: h[1], place: h[2], meta: h[3], price: h[4], inflytt: h[5], visning: h[6], img: h[7] }));
+return {
+dd: dd, menu: menu, flt: flt,
+ddChevron: dd ? 'transform: rotate(180deg)' : '',
+toggleDd: () => this.setState({ dd: !dd }),
+toggleMenu: () => this.setState({ menu: !menu }),
+fltLabel: flt ? 'Dölj sökfilter' : 'Visa sökfilter',
+fltChevron: flt ? 'transform: rotate(180deg)' : '',
+toggleFlt: () => this.setState({ flt: !flt }),
+isProj: isProj, isHome: !isProj,
+projStyle: isProj ? on : off, homeStyle: isProj ? off : on,
+showProj: () => this.setState({ view: 'proj' }),
+showHome: () => this.setState({ view: 'home' }),
+resTitle: isProj ? '9 projekt i hela landet' : 'Bostäder till salu',
+projects: projects, homes: homes
+};
+}
+}
+</script>
+</body>
+</html>
