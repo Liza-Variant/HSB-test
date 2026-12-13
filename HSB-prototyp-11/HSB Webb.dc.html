@@ -6495,43 +6495,7 @@ summary::-webkit-details-marker { display: none; }
         </div>
       </div>
       <div>
-        <div style="background:#d4d4d4; padding:26px 20px; text-align:center">
-          <p style="margin:0 0 16px; font-size:15px; line-height:1.5">Välj region för att hitta lokal kontaktperson eller lokala erbjudanden</p>
-          <div style="position:relative; display:flex; flex-direction:column; align-items:center">
-            <button type="button" onClick="{{ fg_fvt.toggle }}" aria-expanded="{{ fg_fvt.open }}" aria-controls="fgp-fvt" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#111; border:1px solid #111; border-radius:999px; padding:0 16px; min-height:44px; font:inherit; font-size:14px; cursor:pointer; white-space:nowrap; max-width:100%" style-hover="background:#f2f2f2">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
-              <span style="overflow:hidden; text-overflow:ellipsis">Välj region: <strong style="font-weight:600">{{ fgBtn }}</strong></span><span aria-hidden="true">⌄</span>
-            </button>
-            <sc-if value="{{ fg_fvt.open }}" hint-placeholder-val="{{ false }}">
-              <div id="fgp-fvt" role="dialog" aria-label="Välj region" style="position:absolute; left:50%; transform:translateX(-50%); top:calc(100% + 6px); width:min(calc(100vw - 40px),340px); background:#fff; color:#111; border:1px solid #111; border-radius:8px; z-index:30; box-shadow:0 10px 28px rgba(0,0,0,.14); padding:16px; display:flex; flex-direction:column; gap:12px; text-align:left; font-weight:400; letter-spacing:0; text-transform:none">
-                <label for="fg-fvt" style="font-size:14px; font-weight:600">Ange postnummer</label>
-                <div style="display:flex; gap:8px 14px; align-items:center; flex-wrap:wrap">
-                  <input id="fg-fvt" type="text" inputMode="numeric" autocomplete="postal-code" value="{{ fgPost }}" onChange="{{ onFgPost }}" placeholder="T.ex. 117 43" style="width:140px; flex:none; background:#fff; color:#111; border:1px solid #9a9a9a; border-radius:6px; padding:0 12px; min-height:44px; font:inherit; font-size:15px">
-                  <button type="button" onClick="{{ fgGps }}" style="display:inline-flex; align-items:center; gap:8px; background:none; border:none; padding:4px 0; min-height:44px; white-space:nowrap; font:inherit; font-size:14px; color:#111; text-decoration:underline; text-underline-offset:3px; cursor:pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></svg>Använd min position</button>
-                </div>
-                <span aria-live="polite" style="font-size:13px; font-weight:600; min-width:0; margin-top:-4px">{{ fgStatus }}</span>
-                <div style="background:#f2f2f2; margin:0 -16px; padding:12px 16px 8px; display:flex; flex-direction:column; gap:8px">
-                <div style="font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:#3a3a3a">Eller välj i listan</div>
-                <div style="max-height:220px; overflow-y:auto; display:flex; flex-direction:column; margin:0 -16px">
-                  <sc-for list="{{ fgList }}" as="r" hint-placeholder-count="6">
-                    <button type="button" onClick="{{ r.select }}" style="background:{{ r.gbg }}; border:none; border-bottom:1px solid #e2e2e2; padding:11px 16px; font-size:14px; color:#111; font-weight:{{ r.w }}; text-align:left; cursor:pointer" style-hover="background:#e4e4e4">{{ r.label }}</button>
-                  </sc-for>
-                </div>
-                </div>
-                <button type="button" onClick="{{ fg_fvt.toggle }}" style="background:#111; color:#fff; border:none; border-radius:6px; min-height:44px; font:inherit; font-size:14px; font-weight:600; cursor:pointer">Klar</button>
-              </div>
-            </sc-if>
-          </div>
-        </div>
-        <div style="display:flex; gap:16px; margin-top:24px; align-items:flex-start">
-          <div style="width:86px; height:86px; background:#111; border-radius:6px; flex:none"></div>
-          <div style="font-size:13px; line-height:1.6">
-            <div style="font-weight:600; font-size:14px">{{ svcContact }}</div>
-            <div style="color:#5a5a5a">Säljare förvaltningstjänster · {{ foreningSel }}</div>
-            <div style="text-decoration:underline; margin-top:6px">070-111 22 33</div>
-            <div style="text-decoration:underline">forvaltningstjanster@hsb.se</div>
-          </div>
-        </div>
+        <div role="img" aria-label="Bild: förvaltare på plats i föreningen" style="background:#c4c4c4; border-radius:6px; height:220px"></div>
       </div>
     </section>
 
