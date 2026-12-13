@@ -2749,8 +2749,7 @@ summary::-webkit-details-marker { display: none; }
     <section id="bo-faq" style="padding:56px 20px">
       <div style="max-width:1180px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:clamp(24px,4vw,48px); align-items:start">
         <div>
-          <div style="font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; margin-bottom:10px">Vanliga frågor</div>
-          <h2 style="font-size:clamp(24px,3.6vw,32px); margin:0 0 14px">Det här undrar många boende</h2>
+          <h2 style="font-size:clamp(24px,3.6vw,32px); margin:0 0 14px">Vanliga frågor – boende</h2>
           <p style="font-size:15px; line-height:1.6; margin:0 0 20px; max-width:42ch">Svaren gäller de flesta HSB-föreningar. Vissa saker beslutar din förening själv – logga in för att se vad som gäller just där du bor.</p>
           <button onClick="{{ openLogin }}" style="background:#111; color:#fff; border:none; border-radius:6px; padding:12px 20px; font-size:14px; font-weight:600; cursor:pointer" style-hover="opacity:.9">{{ loginLabel }}</button>
         </div>
@@ -2827,16 +2826,28 @@ summary::-webkit-details-marker { display: none; }
       <div style="max-width:1180px; margin:0 auto">
         <div style="font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; margin-bottom:10px">Blanketter</div>
         <h2 style="font-size:clamp(24px,3.6vw,32px); margin:0 0 10px">Blanketter och formulär</h2>
-        <p style="font-size:15px; line-height:1.55; margin:0 0 20px; max-width:56ch">Blanketterna skiljer sig mellan regionerna. Välj din HSB-förening för att se rätt version.</p>
-        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px">
-          <sc-for list="{{ boRegions }}" as="r" hint-placeholder-count="5">
-            <button onClick="{{ r.select }}" style="border:1px solid {{ r.border }}; background:{{ r.bg }}; color:{{ r.fg }}; border-radius:999px; padding:8px 14px; font-size:13px; cursor:pointer; white-space:nowrap">{{ r.label }}</button>
-          </sc-for>
+        <div style="display:flex; align-items:center; gap:12px 24px; flex-wrap:wrap; margin:0 0 20px">
+          <p style="font-size:15px; line-height:1.55; margin:0; max-width:56ch">Blanketterna skiljer sig mellan regionerna. Välj din HSB-förening för att se rätt version.</p>
+          <button type="button" onClick="{{ toggleForeningMenu }}" aria-haspopup="dialog" style="display:inline-flex; align-items:center; gap:8px; background:#fff; color:#111; border:1px solid #111; border-radius:999px; padding:0 16px; min-height:44px; font:inherit; font-size:14px; cursor:pointer; white-space:nowrap; max-width:100%; align-self:flex-start" style-hover="background:#f2f2f2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span style="overflow:hidden; text-overflow:ellipsis">Välj region: <strong style="font-weight:600">{{ foreningLabel }}</strong></span><span aria-hidden="true">⌄</span></button>
         </div>
         <sc-if value="{{ boNoRegion }}" hint-placeholder-val="{{ true }}">
-          <div style="background:#f2f2f2; padding:18px; font-size:14px">Välj region ovan för att visa blanketter.</div>
+          <div style="background:#f2f2f2; padding:18px; font-size:14px">Välj region för att visa blanketter.</div>
         </sc-if>
         <sc-if value="{{ boHasRegion }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:16px">
+            <div style="display:flex; align-items:center; gap:8px; border:1px solid #9a9a9a; border-radius:6px; padding:0 12px; max-width:480px; background:#fff">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex:none"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+              <input type="search" value="{{ blQ }}" onChange="{{ onBlQ }}" placeholder="Sök blankett, t.ex. andrahand eller nycklar" aria-label="Sök blankett" style="flex:1; min-width:0; border:none; outline:none; padding:12px 0; font:inherit; font-size:15px; background:transparent; color:#111">
+              <sc-if value="{{ blHasQ }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ blClearQ }}" aria-label="Rensa sökningen" style="background:none; border:none; width:32px; height:32px; cursor:pointer; font-size:18px; color:#111">×</button></sc-if>
+            </div>
+            <div role="group" aria-label="Filtrera blanketter" style="display:flex; gap:8px; flex-wrap:wrap; align-items:center">
+              <sc-for list="{{ blCats }}" as="c" hint-placeholder-count="5"><button type="button" onClick="{{ c.go }}" aria-pressed="{{ c.pressed }}" style="border:1px solid #111; background:{{ c.bg }}; color:{{ c.fg }}; border-radius:999px; padding:0 14px; min-height:36px; font-size:13px; font-weight:600; cursor:pointer; white-space:nowrap; font-family:inherit">{{ c.t }} ({{ c.n }})</button></sc-for>
+              <span aria-hidden="true" style="width:1px; height:24px; background:#cfcfcf; margin:0 4px"></span>
+              <sc-for list="{{ blTypes }}" as="c" hint-placeholder-count="2"><button type="button" onClick="{{ c.go }}" aria-pressed="{{ c.pressed }}" style="border:1px solid #111; background:{{ c.bg }}; color:{{ c.fg }}; border-radius:6px; padding:0 14px; min-height:36px; font-size:13px; font-weight:600; cursor:pointer; white-space:nowrap; font-family:inherit">{{ c.t }} ({{ c.n }})</button></sc-for>
+            </div>
+            <div aria-live="polite" style="font-size:13px; color:#3a3a3a">{{ blCount }}</div>
+          </div>
+          <sc-if value="{{ blNone }}" hint-placeholder-val="{{ false }}"><div style="background:#f2f2f2; padding:18px; font-size:14px">Inga blanketter matchar. Prova ett annat sökord eller välj Alla.</div></sc-if>
           <div style="border-top:1px solid #dcdcdc; display:flex; flex-direction:column">
             <sc-for list="{{ boBlanketter }}" as="b" hint-placeholder-count="6">
               <div style="border-bottom:1px solid #dcdcdc; padding:14px 0; display:flex; gap:14px; align-items:center; flex-wrap:wrap">
@@ -9234,7 +9245,7 @@ class Component extends DCLogic {
         ];
         const open = this.state.boFaqOpen ?? -1;
         const regs = ["HSB Malmö", "HSB Stockholm", "HSB Göteborg", "HSB Östergötland", "HSB Norr"];
-        const reg = this.state.boRegion || "";
+        const reg = (this.state.forening || "").startsWith("HSB ") ? this.state.forening : "";
         const quick = [
             { t: "Vanliga frågor", d: "TV, bredband, parkering, tvättstuga och mer.", href: "#bo-faq", action: () => {} },
             { t: "Felanmälan", d: "Anmäl fel i lägenheten eller huset.", href: "#felanmalan", action: (e) => { this.nav("felanmalan")(e); window.scrollTo(0, 0); } },
@@ -9257,14 +9268,19 @@ class Component extends DCLogic {
           boRegions: regs.map(r => ({ label: r, bg: r === reg ? "#111" : "#fff", fg: r === reg ? "#fff" : "#111", border: r === reg ? "#111" : "#cfcfcf", select: () => this.setState({ boRegion: r === reg ? "" : r }) })),
           boNoRegion: !reg,
           boHasRegion: !!reg,
-          boBlanketter: [
-            { t: "Medgivande autogiro", kind: "PDF", cta: "Ladda ner" },
-            { t: "Ansökan om andrahandsuthyrning", kind: "Formulär", cta: "Fyll i" },
-            { t: "Ansökan om ombyggnad", kind: "Formulär", cta: "Fyll i" },
-            { t: "Beställning av nycklar och taggar", kind: "Formulär", cta: "Fyll i" },
-            { t: "Uppsägning av lägenhet (hyresrätt)", kind: "PDF", cta: "Ladda ner" },
-            { t: "Ansökan om parkeringsplats", kind: "Formulär", cta: "Fyll i" }
-          ]
+          ...(() => {
+            const L = [["Medgivande autogiro", "PDF", "Ekonomi"], ["Ansökan om andrahandsuthyrning", "Formulär", "Bostaden"], ["Ansökan om ombyggnad", "Formulär", "Bostaden"], ["Beställning av nycklar och taggar", "Formulär", "Bostaden"], ["Uppsägning av lägenhet (hyresrätt)", "PDF", "Flytt"], ["Ansökan om parkeringsplats", "Formulär", "Parkering och förråd"], ["Ansökan om förråd", "Formulär", "Parkering och förråd"], ["Överlåtelseavtal bostadsrätt", "PDF", "Flytt"], ["Ansökan om medlemskap i brf", "Formulär", "Flytt"], ["Ändring av betalningsmottagare", "PDF", "Ekonomi"], ["Anmälan om husdjur", "Formulär", "Bostaden"], ["Fullmakt", "PDF", "Ekonomi"]];
+            const cats = ["Alla", "Bostaden", "Flytt", "Ekonomi", "Parkering och förråd"];
+            const cat = this.state.blCat || "Alla"; const typ = this.state.blTyp || ""; const q = (this.state.blQ || "").trim().toLowerCase();
+            const res = L.filter(([t, k, c]) => (cat === "Alla" || c === cat) && (!typ || k === typ) && (!q || (t + " " + c + " " + k).toLowerCase().includes(q)));
+            return {
+              blQ: this.state.blQ || "", onBlQ: (e) => this.setState({ blQ: e.target.value }), blClearQ: () => this.setState({ blQ: "" }), blHasQ: !!q,
+              blCats: cats.map(c => { const on = c === cat; return { t: c, n: c === "Alla" ? L.length : L.filter(x => x[2] === c).length, pressed: on ? "true" : "false", bg: on ? "#111" : "#fff", fg: on ? "#fff" : "#111", go: () => this.setState({ blCat: c }) }; }),
+              blTypes: ["Formulär", "PDF"].map(k => { const on = k === typ; return { t: k, n: L.filter(x => x[1] === k && (cat === "Alla" || x[2] === cat)).length, pressed: on ? "true" : "false", bg: on ? "#111" : "#fff", fg: on ? "#fff" : "#111", go: () => this.setState({ blTyp: on ? "" : k }) }; }),
+              blCount: res.length + (res.length === 1 ? " blankett" : " blanketter"), blNone: res.length === 0,
+              boBlanketter: res.map(([t, kind, c]) => ({ t, kind: kind + " · " + c, cta: kind === "PDF" ? "Ladda ner" : "Fyll i" }))
+            };
+          })()
         };
       })(),
       medJoin: (e) => { if (e && e.preventDefault) e.preventDefault(); },
@@ -10322,7 +10338,7 @@ class Component extends DCLogic {
           fgStatus: this.state.fgSrc && P ? "✓ " + forening + (this.state.fgSrc === "gps" ? " (din position)" : "") : "",
           fgList: labels.map(l => ({ label: l, gbg: l === forening ? "#dcdcdc" : "#f2f2f2", bg: l === forening ? "#ececec" : "#fff", w: l === forening ? "600" : "400", select: () => this.setState({ ...shut, forening: l, fgPost: "", fgSrc: "" }) }))
         };
-        ["fvt","dela","om","l0","l1","l2","l3","l4","bo","ft"].forEach(k => { o["fg_" + k] = mk(k); });
+        ["fvt","dela","om","l0","l1","l2","l3","l4","bo","ft","bl"].forEach(k => { o["fg_" + k] = mk(k); });
         return o;
       })(),
       onForeningSelect: (e) => this.setState({ forening: e.target.value, ktOffice: 0, locMsg: "", menu1: false, menu2: false, menu3: false, menu4: false }),

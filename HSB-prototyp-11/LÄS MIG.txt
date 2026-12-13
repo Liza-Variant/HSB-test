@@ -1,4 +1,4 @@
-HSB prototyp – version för GitHub Pages / användartester (13 december 2026)
+HSB prototyp – version för GitHub Pages / användartester (13 december 2026, kväll)
 
 Startlänkar:
 - index.html      Publika webben (hsb.se – Privat och Brf)
