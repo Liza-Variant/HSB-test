@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<section style="background:#f5f5f5; padding:52px 20px">
+  <div style="max-width:1180px; margin:0 auto">
+    <h2 style="font-size:clamp(24px,3.6vw,32px); margin:0 0 4px">Vanliga frågor och svar</h2>
+    <sc-if value="{{ hasLabel }}" hint-placeholder-val="{{ false }}">
+      <p style="font-size:14px; color:#3a3a3a; margin:0 0 8px">{{ label }}</p>
+    </sc-if>
+    <div style="height:16px"></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:14px; align-items:start">
+      <sc-for list="{{ items }}" as="q" hint-placeholder-count="6">
+        <div style="background:#fff; border:1px solid #dcdcdc; border-radius:4px">
+          <button type="button" onClick="{{ q.toggle }}" aria-expanded="{{ q.exp }}" style="width:100%; background:none; border:none; padding:16px; display:flex; align-items:center; gap:12px; cursor:pointer; text-align:left; font:inherit; color:#111; min-height:52px">
+            <span style="font-size:15px; font-weight:600; flex:1">{{ q.text }}</span>
+            <span aria-hidden="true" style="font-size:14px; transform:rotate({{ q.rot }}deg)">⌄</span>
+          </button>
+          <sc-if value="{{ q.open }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 16px 16px; display:flex; flex-direction:column; gap:10px">
+              <p style="font-size:14px; line-height:1.6; margin:0; color:#2a2a2a; text-wrap:pretty">{{ q.answer }}</p>
+              <a href="#fraga" onClick="{{ q.read }}" style="align-self:flex-start; font-size:14px; font-weight:600; color:#111; text-decoration:underline; text-underline-offset:3px">Läs hela svaret →</a>
+            </div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+    <div style="margin-top:18px"><a href="#fragor" onClick="{{ all }}" style="font-size:14px; font-weight:600; color:#111; text-decoration:underline; text-underline-offset:3px">Gå till alla frågor och svar →</a></div>
+  </div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;label&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;q1&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;q2&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;q3&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;q4&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;q5&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;q6&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;a1&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;a2&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;a3&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;a4&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;a5&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;a6&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;onOpen&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;(o: {q: string, a: string, label: string}) =&gt; void&quot;},&quot;onAll&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;() =&gt; void&quot;}}">
+class Component extends DCLogic {
+  state = { open: null };
+  renderVals() {
+    const P = this.props, def = "Kontakta oss så berättar vi mer om hur det fungerar för er.";
+    const pairs = [[P.q1, P.a1], [P.q2, P.a2], [P.q3, P.a3], [P.q4, P.a4], [P.q5, P.a5], [P.q6, P.a6]].filter(p => p[0]).map(p => ({ t: p[0], a: p[1] || def }));
+    const stop = (e) => { if (e && e.preventDefault) e.preventDefault(); };
+    return {
+      label: P.label || "",
+      hasLabel: !!P.label,
+      items: pairs.map((x, i) => ({
+        text: x.t, answer: x.a,
+        open: this.state.open === i, exp: this.state.open === i ? "true" : "false", rot: this.state.open === i ? 180 : 0,
+        toggle: () => this.setState(s => ({ open: s.open === i ? null : i })),
+        read: (e) => { stop(e); if (P.onOpen) P.onOpen({ q: x.t, a: x.a, label: P.label || "" }); }
+      })),
+      all: (e) => { stop(e); if (P.onAll) P.onAll({ label: P.label || "" }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

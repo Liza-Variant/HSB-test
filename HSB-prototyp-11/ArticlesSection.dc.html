@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<section style="padding:56px 20px 72px">
+  <div style="max-width:1180px; margin:0 auto">
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:12px 24px; flex-wrap:wrap; margin-bottom:24px">
+      <h2 style="font-size:clamp(24px,3.6vw,32px); margin:0">{{ heading }}</h2>
+      <a href="#" style="font-size:14px; font-weight:600; color:#111; text-decoration:underline; text-underline-offset:3px">Fler artiklar i kunskapsbanken →</a>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:24px">
+      <sc-for list="{{ items }}" as="a" hint-placeholder-count="3">
+        <a href="#" style="display:flex; flex-direction:column; gap:16px; color:#111; text-decoration:none; min-width:0" style-hover="opacity:.85">
+          <div style="background:#d4d4d4; aspect-ratio:3/2; width:100%; position:relative">
+            <span style="position:absolute; left:14px; top:14px; background:#fff; color:#111; font-size:12px; font-weight:600; padding:5px 11px; border-radius:999px">{{ a.tag }}</span>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:8px">
+            <sc-if value="{{ a.hasMeta }}" hint-placeholder-val="{{ false }}"><div style="font-size:13px; color:#5a5a5a">{{ a.meta }}</div></sc-if>
+            <div style="font-size:20px; font-weight:600; line-height:1.25; text-wrap:balance">{{ a.title }}</div>
+            <div style="font-size:15px; line-height:1.55; color:#3a3a3a; text-wrap:pretty">{{ a.text }}</div>
+            <span style="font-size:14px; font-weight:600; text-decoration:underline; text-underline-offset:3px; margin-top:4px">{{ a.cta }} →</span>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;heading&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Relaterade artiklar&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;t1&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Kampanj&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;t2&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Börja bospara&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;t3&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;HSB: Sveriges nöjdaste kunder 2024&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const p = this.props;
+    const body = "Hos HSB köper du till exempel alltid till fast pris. Läs mer om vad du kan förvänta dig hos oss.";
+    const mk = (i, dt, dd, dtag) => ({
+      title: p["t" + i] || dt,
+      text: p["d" + i] || dd,
+      tag: p["tag" + i] || dtag,
+      meta: (p["m" + i] || "").replace(/\s*·?\s*Lästid \d+ min\s*·?\s*/g, "").trim(),
+      get hasMeta() { return !!this.meta; },
+      cta: p["cta" + i] || "Läs artikeln"
+    });
+    return {
+      heading: p.heading || "Relaterade artiklar",
+      items: [
+        mk(1, "Kampanj", body, "Erbjudande"),
+        mk(2, "Börja bospara", body, "Guide"),
+        mk(3, "HSB: Sveriges nöjdaste kunder 2024", "HSB hamnar på förstaplats för nöjdaste kunder vid inflyttning.", "Nyhet")
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

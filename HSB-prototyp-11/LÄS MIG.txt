@@ -1,0 +1,25 @@
+HSB prototyp – version för GitHub Pages / användartester (13 december 2026)
+
+Startlänkar:
+- index.html      Publika webben (hsb.se – Privat och Brf)
+- inloggad.html   Inloggad vy (Vägen in → Mitt HSB / Mitt Uppdrag)
+
+Direktlänkar:
+- HSB Inloggad.dc.html#mitthsb       Mitt HSB direkt
+- HSB Inloggad.dc.html#mittuppdrag   Mitt Uppdrag direkt
+- HSB Webb.dc.html#start             Brf-startsidan
+- HSB Webb.dc.html#sokbostad         Sök bostad
+
+Publicera på GitHub:
+1. Packa upp zip-filen.
+2. Lägg ALLA filer och mappar i roten av ett repo (eller i mappen /docs).
+3. Settings › Pages › välj branch (och /root eller /docs) › Save.
+4. Öppna https://<användare>.github.io/<repo>/ – index.html skickar vidare.
+Filen .nojekyll ska följa med (den gör att GitHub Pages serverar alla filer som de är).
+
+Obs:
+- Måste köras via webbserver (http/https), inte genom att dubbelklicka på filerna.
+- React hämtas från ett CDN, så testdatorn behöver internet.
+- Typsnittet Britti Sans är licensierat – kontrollera licensen innan prototypen delas publikt.
+- Inloggning är simulerad och sparas i webbläsarens localStorage. Rensa webbplatsdata för att börja om mellan testpersoner.
+- Allt innehåll (texter, siffror, personer) är exempel.
